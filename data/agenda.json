@@ -1,852 +1,12 @@
 {
   "meta": {
-    "noiz_eguneratua": "2026-12-23T13:00:45.859634+00:00",
-    "ekitaldi_kopurua": 7014,
+    "noiz_eguneratua": "2026-12-24T13:04:52.417338+00:00",
+    "ekitaldi_kopurua": 7008,
     "iturriak": [
       "kulturklik.eus"
     ]
   },
   "ekitaldiak": [
-    {
-      "ekitaldia": "Berriz Kulturaz Blai 2026: \"Alonso, ezinezko mandatuen mezularia",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "17:30",
-      "lekua": {
-        "non": "Jardín ayuntamiento",
-        "herria": "Berriz",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.193923,
-          -2.589165
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DaSZ9lPs-lV",
-      "irudiaren_url": "/contenidos/evento/2026071513065997/es_def/images/23423.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "f56ec784"
-    },
-    {
-      "ekitaldia": "Mireia Delgado: \"Haur literatura eta berriak",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "17:30",
-      "lekua": {
-        "non": "Biblioteca Central de San Sebastián (Sección infantil)",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.32334,
-          -1.984989
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/es/agenda/haur-literatura-delgado-septiembre",
-      "irudiaren_url": "/contenidos/evento/2026073105061932/es_def/images/52121.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "68dd2d59"
-    },
-    {
-      "ekitaldia": "IRAKURLE TALDEA: \"Itzalen distira",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "17:30",
-      "lekua": {
-        "non": "Biblioteca de Beasain",
-        "herria": "Beasain",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.047457,
-          -2.196274
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.beasain.eus/ezagutu/zatoz/agenda/ekitaldiaren%20zehaztasunak/119660/-/irakurle-taldea",
-      "irudiaren_url": "/contenidos/evento/2026090914482077/es_def/images/Sintitulo28.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "7b5bb287"
-    },
-    {
-      "ekitaldia": "Cuentacuentos: \"Harroxko",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Centro Cultural Loiola",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3127197497462,
-          -1.96513652801513
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/es/agenda/jaka-peluaga-harroxko",
-      "irudiaren_url": "/contenidos/evento/2026072305035206/es_def/images/45.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "bb7e6d64"
-    },
-    {
-      "ekitaldia": "Elkarrizketa \"Museoa urtu\" artelanaren inguruan",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Musée Basque (Museo Vasco de Bayona)",
-        "herria": "Baiona",
-        "herrialdea": "Lapurdi",
-        "koordenatuak": [
-          43.4922535379072,
-          -1.4736270904541
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/elkarrizketa-museoa-urtu-artelanaren-inguruan",
-      "irudiaren_url": "/contenidos/evento/2026090405013088/es_def/images/Hitzaldia.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ff7cb90d"
-    },
-    {
-      "ekitaldia": "Cuentacuentos: Itziar Sanez \"Ipuinetatik jabekuntzarantz",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Biblioteca Municipal Aizkibel (Azkoitia)",
-        "herria": "Azkoitia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.1728380420969,
-          -2.30629205703735
-        ]
-      },
-      "prezioa": null,
-      "url": "https://azkoitia.eus/es/agenda/ipuin-kontaketa-ipuinetatik-jabekuntzarantz-itziar-saenzekin/2026-09-24-18-00",
-      "irudiaren_url": "/contenidos/evento/2026091812131396/es_def/images/Ipuinkontalaria.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "5efd3e53"
-    },
-    {
-      "ekitaldia": "Tertulia literaria: \"ODOLEKOAK",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Biblioteca Municipal de Zarauz Sanz Enea",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2857734750049,
-          -2.1691882610321
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.zarautz.eus/es/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESched=null",
-      "irudiaren_url": "/contenidos/evento/2026083111431354/es_def/images/39.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c5dfd74f"
-    },
-    {
-      "ekitaldia": "Club De Literatura En Euskera",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Biblioteca Municipal",
-        "herria": "Legazpi",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.05021895005582,
-          -2.3335722887120385
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.legazpi.eus/es/legazpi/vive/agenda/eventodetalle/1727/-/club-de-literatura-en-euskera",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3d9ab008"
-    },
-    {
-      "ekitaldia": "Lezo, dantzaren sehaska",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Biblioteca de Segura",
-        "herria": "Segura",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.0094172987057,
-          -2.25234746932983
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DcwjGzNsUD6?stkn=MWllZ2J1YThjODZuYQ==",
-      "irudiaren_url": "/contenidos/evento/2026091807381363/es_def/images/3243232.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "1d089c59"
-    },
-    {
-      "ekitaldia": "Rataplán 2026: \"Kea",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Parque Los Hermanos",
-        "herria": "Barakaldo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.29782,
-          -2.991205
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.barakaldo.eus/portal/documents/20682/631d03e2-1c64-475b-acb1-49922a0ab14c",
-      "irudiaren_url": "/contenidos/evento/2026091814230012/es_def/images/28.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a8a93969"
-    },
-    {
-      "ekitaldia": "Plazarik Plaza 2026: \"Plaza bete dantza",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Sabino Arana 50",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.256963,
-          -2.923441
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturabarrutik.eus/programa/plazarik-plaza-2026",
-      "irudiaren_url": "/contenidos/evento/2026092112130162/es_def/images/DonDiego1G.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3da800a6"
-    },
-    {
-      "ekitaldia": "Bideoaldia",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "18:45",
-      "lekua": {
-        "non": "Cines Trueba",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3223366225032,
-          -1.97470664978027
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/es/agenda/bideoaldia-festival-de-cine-2026",
-      "irudiaren_url": "/contenidos/evento/2026073105062651/es_def/images/32432423.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a0c8099d"
-    },
-    {
-      "ekitaldia": "Eszena Kalera 2026: \"Finito-Infinito",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Plaza Ugarte (Otxarkoaga)",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.26019,
-          -2.901744
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturabarrutik.eus/programa/eszena-kalera-2026",
-      "irudiaren_url": "/contenidos/evento/2026090110401783/es_def/images/finitoinfinitoportada.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "25346518"
-    },
-    {
-      "ekitaldia": "Eszena Kalera 2026: \"Baboom",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Plaza Campa Ibaizabal",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.24302,
-          -2.92518
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturabarrutik.eus/programa/eszena-kalera-2026",
-      "irudiaren_url": "/contenidos/evento/2026090110564064/es_def/images/24324324.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2f5dbb05"
-    },
-    {
-      "ekitaldia": "Charla: Folkorea eta Jaia",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Frontón del Ayuntamiento",
-        "herria": "Leioa",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.32580207042292,
-          -2.987508773803711
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/Dc_MlvRimaA?stkn=MXI4aHIzaW1qNDlsdQ==",
-      "irudiaren_url": "/contenidos/evento/2026090813221154/es_def/images/Proyectonuevo11.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e3ab267a"
-    },
-    {
-      "ekitaldia": "Juan Cralos Rilo",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Parque Lamuza",
-        "herria": "Laudio/Llodio",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          43.143332,
-          -2.962985
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.zuin.net/event/juan-carlos-rilo-musikari-galiziarraren-kontzertua-laudion?lang=es",
-      "irudiaren_url": "/contenidos/evento/2026091113480869/es_def/images/CarlosRilo.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "420e7b30"
-    },
-    {
-      "ekitaldia": "Idazleekin solasean: Jabier Muguruza: \"Café Mokka",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Centro Cívico de Basozelai",
-        "herria": "Basauri",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2345418726433,
-          -2.89502620697021
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/09/24/idazleekin-solasean-jabier-muguruza-cafe-mokka-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026091807370154/es_def/images/2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "08d1bc7d"
-    },
-    {
-      "ekitaldia": "Rataplán 2026: \"Tupper",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Parque Los Hermanos",
-        "herria": "Barakaldo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.29782,
-          -2.991205
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.barakaldo.eus/portal/documents/20682/631d03e2-1c64-475b-acb1-49922a0ab14c",
-      "irudiaren_url": "/contenidos/evento/2026091814242181/es_def/images/32432.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6d43efee"
-    },
-    {
-      "ekitaldia": "MusikAuzo 2026: MAIALEN IBARRA (aplazado a septiembre)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Plaza del Funicular",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.26861,
-          -2.92629
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturabarrutik.eus/programa/musikauzo-2026",
-      "irudiaren_url": "/contenidos/evento/2026051213443705/es_def/images/57.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "16d1e2f3"
-    },
-    {
-      "ekitaldia": "AKEYLARRE",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Dock Bilbao",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.264628,
-          -2.926846
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/09/24/akeylarre-colectivo-mugi-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092211140340/es_def/images/31.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "f1838670"
-    },
-    {
-      "ekitaldia": "Danel Galdaera: \"Egia itsusia da",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Laba",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.81654892510528,
-          -1.6420307443748186
-        ]
-      },
-      "prezioa": null,
-      "url": "https://laba.eus/ekintzak/egia-itsusia-da",
-      "irudiaren_url": "/contenidos/evento/2026092212404087/es_def/images/43.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "addb6f2d"
-    },
-    {
-      "ekitaldia": "Dantzaldia 2026: \"A ojo",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Sala Rekalde",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.26475,
-          -2.93561
-        ]
-      },
-      "prezioa": null,
-      "url": "https://dantzaldia.org/programacion/cia-carmen-fumero",
-      "irudiaren_url": "/contenidos/evento/2026092315055710/es_def/images/23.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "90845ed6"
-    },
-    {
-      "ekitaldia": "Carminho (24 de septiembre - Bilbao)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Arriaga antzokia",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2594872108799,
-          -2.92489528656005
-        ]
-      },
-      "prezioa": 24.0,
-      "url": "https://www.teatroarriaga.eus/programacion/carminho",
-      "irudiaren_url": "/contenidos/evento/2026060511352520/es_def/images/35.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0fec5bec"
-    },
-    {
-      "ekitaldia": "FAKEAR eta A nice place to be (Atabal, Biarritz)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Atabal",
-        "herria": "Biarritz",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.4599592774731,
-          -1.539888381958
-        ]
-      },
-      "prezioa": 29.0,
-      "url": "https://www.atabal/-biarritz.fr/agenda/concerts/fakear-jeudi-24-septembre-2026",
-      "irudiaren_url": "/contenidos/evento/2026061610432369/es_def/images/32.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3dc66b05"
-    },
-    {
-      "ekitaldia": "Rataplan 2026: \"Domte",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Parque de las Esculturas",
-        "herria": "Barakaldo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.294133,
-          -2.990121
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.barakaldo.eus/portal/documents/20682/631d03e2-1c64-475b-acb1-49922a0ab14c",
-      "irudiaren_url": "/contenidos/evento/2026091814260283/es_def/images/45.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0a274f7f"
-    },
-    {
-      "ekitaldia": "Koxkak: Umore Garratza",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Gaiarre antzokia",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.8157087632981,
-          -1.6418981552124
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://teatrogayarre.com/koxkak-umore-garratza",
-      "irudiaren_url": "/contenidos/evento/2026042111551310/es_def/images/pu.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "cb01507a"
-    },
-    {
-      "ekitaldia": "Lipe Court",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Altxerri Jazz Club",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.322711275052,
-          -1.98122978210449
-        ]
-      },
-      "prezioa": null,
-      "url": "https://altxerri.com/",
-      "irudiaren_url": "/contenidos/evento/2026082709044624/es_def/images/55.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "270d9eff"
-    },
-    {
-      "ekitaldia": "Rüdiger: presentación del nuevo disco \"Love is a muscle",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:15",
-      "lekua": {
-        "non": "Bilboko kafe antzokia",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2637844046885,
-          -2.92798519134521
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.kafeantzokia.eus/es/agenda/rudiger-iraila2026-kafeantzokia-bilbo",
-      "irudiaren_url": "/contenidos/evento/2026070614322053/es_def/images/32.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "63364818"
-    },
-    {
-      "ekitaldia": "Rüdiger: \"Love is a muscle",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:15",
-      "lekua": {
-        "non": "Bilboko kafe antzokia",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2637844046885,
-          -2.92798519134521
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.kafeantzokia.eus/es/agenda/rudiger-iraila2026-kafeantzokia-bilbo",
-      "irudiaren_url": "/contenidos/evento/2026070614322053/es_def/images/32.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "17b67425"
-    },
-    {
-      "ekitaldia": "Zucchero (24 de septiembre - Baluarte)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Auditorio Baluarte",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.8148587900543,
-          -1.64674758911132
-        ]
-      },
-      "prezioa": 55.0,
-      "url": "https://www.baluarte.com/es/agenda/evento/zucchero",
-      "irudiaren_url": "/contenidos/evento/2025121612423347/es_def/images/zu.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c52128d5"
-    },
-    {
-      "ekitaldia": "Cineclub de Ermua: \"La última ronda en Venecia",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Ermua Antzokia",
-        "herria": "Ermua",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.18602,
-          -2.500759
-        ]
-      },
-      "prezioa": 4.15,
-      "url": "https://www.ermua.eus/es/agenda/ultima-ronda-venecia-vos-cine-club",
-      "irudiaren_url": "/contenidos/evento/2026090411372425/es_def/images/77.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a0c7ef60"
-    },
-    {
-      "ekitaldia": "Brath",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Bilborock",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.25717541127295,
-          -2.927548458327492
-        ]
-      },
-      "prezioa": 18.0,
-      "url": "https://www.instagram.com/p/DdE6OZBCNE4",
-      "irudiaren_url": "/contenidos/evento/2026091110212140/es_def/images/br.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c29dee2c"
-    },
-    {
-      "ekitaldia": "Elimberri",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Borderline Fabrika",
-        "herria": "Hendaye",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.35329885374631,
-          -1.78142842688492
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/elimberri-17",
-      "irudiaren_url": "/contenidos/evento/2026092205002443/es_def/images/3.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "cbb17e2b"
-    },
-    {
-      "ekitaldia": "Arin korua",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Iglesia Saint-Etienne",
-        "herria": "Saint-Jean-de-Luz",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.3878675,
-          -1.660283
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/arin-korua-4",
-      "irudiaren_url": "/contenidos/evento/2026091413452325/es_def/images/2222.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a6a00d41"
-    },
-    {
-      "ekitaldia": "Fiestas de Urnieta 2026: MEVALLAR, SUPERLORE eta LAPPA",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-24",
-      "hasiera_ordua": "23:00",
-      "lekua": {
-        "non": "Txosnagunea",
-        "herria": "Urnieta",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2482,
-          -1.990517
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/urnietako_txoznabatzordea/p/DdT0z5aCAJV?img_index=2",
-      "irudiaren_url": "/contenidos/evento/2026091712205271/es_def/images/images1.jfif",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a17263ac"
-    },
     {
       "ekitaldia": "Dino Familia",
       "azalpena": "",
@@ -131357,6 +130517,30 @@
       "id": "2ec3dbdb"
     },
     {
+      "ekitaldia": "Olentzero y Mari Domingi",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-24",
+      "hasiera_ordua": "10:30",
+      "lekua": {
+        "non": "Por toda la ciudad - Ayuntamiento",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.320725,
+          -1.984449
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.donostiakultura.eus/es/agenda/maridomingi-olentzero-2026",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "5c5ec21c"
+    },
+    {
       "ekitaldia": "Santurtzi Navidad 2026-2027: Kalejira de Olentzero y Mari Domingi",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -131477,6 +130661,30 @@
       "id": "0732ec0a"
     },
     {
+      "ekitaldia": "Winston Largo, Amildegi eta DJ EGA",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-24",
+      "hasiera_ordua": "24:30",
+      "lekua": {
+        "non": "Gaztetxea",
+        "herria": "Elgoibar",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.215187,
+          -2.415702
+        ]
+      },
+      "prezioa": null,
+      "url": "https://musikazuzenean.eus/ekitaldia/winston-largo-amildegi-dj-ega",
+      "irudiaren_url": "/contenidos/evento/2026122310040428/es_def/images/Untitled5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4d4deb89"
+    },
+    {
       "ekitaldia": "Banda Municipal de Azpeitia: Concierto de Navidad",
       "azalpena": "",
       "mota": "musika",
@@ -131549,6 +130757,30 @@
       "id": "befe1f2b"
     },
     {
+      "ekitaldia": "Sasikumeak eta Mousse",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-25",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Txantxarreka Gaztetxea. Heriz Pasealekua",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.320725,
+          -1.984449
+        ]
+      },
+      "prezioa": null,
+      "url": "https://musikazuzenean.eus/ekitaldia/sasikumeak-mousse",
+      "irudiaren_url": "/contenidos/evento/2026122310074582/es_def/images/ProgramaFiestasLasMercedes2026enLasArenas.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "6505575c"
+    },
+    {
       "ekitaldia": "Segis (25 y 26 de diciembre - Jimmy Jazz Gasteiz)",
       "azalpena": "",
       "mota": "musika",
@@ -131619,6 +130851,54 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "bc59de33"
+    },
+    {
+      "ekitaldia": "Segis",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-25",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "Sala Jimmy Jazz",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8524667920482,
+          -2.67658710479736
+        ]
+      },
+      "prezioa": 20.0,
+      "url": "https://jimmyjazzgasteiz.com/",
+      "irudiaren_url": "/contenidos/evento/2026100721073392/es_def/images/55.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "11c52975"
+    },
+    {
+      "ekitaldia": "Laino Beltzak eta Non Grata",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-25",
+      "hasiera_ordua": "21:30",
+      "lekua": {
+        "non": "Inkernu taberna",
+        "herria": "Eskoriatza",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.017074,
+          -2.52698
+        ]
+      },
+      "prezioa": null,
+      "url": "https://musikazuzenean.eus/ekitaldia/laino-beltzak-non-grata",
+      "irudiaren_url": "/contenidos/evento/2026122310062723/es_def/images/Untitled5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d78511ab"
     },
     {
       "ekitaldia": "Gabonak Arte 2026: \"LILLIPUT - JUGAMOS A CUENTOS",
@@ -131955,6 +131235,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "439ba923"
+    },
+    {
+      "ekitaldia": "Mursego eta Lumi (KO. KO. Kopetan Koskorra kultur topaketak)",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-26",
+      "hasiera_ordua": "16:30",
+      "lekua": {
+        "non": "Gaztetxea",
+        "herria": "Zaldibar",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.17097,
+          -2.54713
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/26/mursego-eta-lumi-ko-ko-kopetan-koskorra-kultur-topaketak-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122307544189/es_def/images/2026122307544189KOKOkartela117980088819470029902.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "73eab363"
     },
     {
       "ekitaldia": "Charlie supertxakurra",
@@ -132387,6 +131691,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "87cf3d1a"
+    },
+    {
+      "ekitaldia": "80º Concurso De Villancicos \"Gipuzkoa",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-26",
+      "hasiera_ordua": "18:30",
+      "lekua": {
+        "non": "Lekuona Fabrika",
+        "herria": "Errenteria",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.312752,
+          -1.899633
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://kultura.errenteria.eus/es/agenda/evento/80o-concurso-de-villancicos-gipuzkoa-6bhpn7",
+      "irudiaren_url": "/contenidos/evento/2026122312353522/es_def/images/cv.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "18921395"
     },
     {
       "ekitaldia": "Ines Osinaga eta ahizpak",
@@ -132917,6 +132245,30 @@
       "id": "501b460d"
     },
     {
+      "ekitaldia": "Ballet en el cine: \"El Cascanueces",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-26",
+      "hasiera_ordua": "19:45",
+      "lekua": {
+        "non": "Teatro Coliseo",
+        "herria": "Eibar",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1859895526333,
+          -2.46851205825805
+        ]
+      },
+      "prezioa": 9.0,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/26/ballet-en-el-cine-el-cascanueces-eibar-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122308092819/es_def/images/2627rbocinemathumbnailsnutcrack683x10241.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "6ae02181"
+    },
+    {
       "ekitaldia": "Dantza Plazetan 2026: Salbatzaile Dantza Taldea",
       "azalpena": "",
       "mota": "dantza",
@@ -133133,6 +132485,30 @@
       "id": "0fd2e59f"
     },
     {
+      "ekitaldia": "Nøgen eta Mugan",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-26",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Doka Kafe Antzokia",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.312694,
+          -2.001533
+        ]
+      },
+      "prezioa": 12.0,
+      "url": "https://www.doka.eus/agenda/mugan-nogen-67048d63",
+      "irudiaren_url": "/contenidos/evento/2026122310160932/es_def/images/Ngen2.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "52221190"
+    },
+    {
       "ekitaldia": "Peiremans eta (26 y 27 de diciembre - Dabadaba)",
       "azalpena": "",
       "mota": "musika",
@@ -133203,6 +132579,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "91fa4cc0"
+    },
+    {
+      "ekitaldia": "Cabron Dandy, Deriba eta Errekada",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-26",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "Orbeko Etxea",
+        "herria": "Laudio/Llodio",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          43.1304,
+          -2.97472
+        ]
+      },
+      "prezioa": 5.0,
+      "url": "https://musikazuzenean.eus/ekitaldia/cabron-dandy-deriba-errekada",
+      "irudiaren_url": "/contenidos/evento/2026122310413184/es_def/images/images2.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4e546350"
     },
     {
       "ekitaldia": "CANDLELIGHT Vitoria-Gasteiz: \"Bandas Sonoras de Películas Navideñas",
@@ -133491,6 +132891,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "9bc6e752"
+    },
+    {
+      "ekitaldia": "Kult Komedia Gauak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-27",
+      "hasiera_ordua": "13:00",
+      "lekua": {
+        "non": "Kult Parnasoa",
+        "herria": "Gernika-Lumo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.31046,
+          -2.67533
+        ]
+      },
+      "prezioa": 10.0,
+      "url": "https://www.instagram.com/p/DhQMT3fB0Px?cnvx=MW83cjlqbWNkMzdoeg==",
+      "irudiaren_url": "/contenidos/evento/2026122311204542/es_def/images/Untitled5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "86bc25cd"
     },
     {
       "ekitaldia": "Zinema Guztiontzat: \"Super Charlie",
@@ -135221,6 +134645,30 @@
       "id": "f88edd41"
     },
     {
+      "ekitaldia": "Presentación del Libro Recopilatorio de 'TOPAKETAK 2026' en el Centro Extremeño Bilbao",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-28",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Centro Extremeño Bilbao - Iturribide nº118",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.256963,
+          -2.923441
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/28/presentacion-del-libro-recopilatorio-de-topaketak-2026-en-el-centro-extremeno-bilbao/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122307521183/es_def/images/2026122307521183topaketak2026libro17980087319957112358.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "fbc6d68d"
+    },
+    {
       "ekitaldia": "Bizkaiko hotsak 2026: Lucie Záková y Carlos Arturo Guerra",
       "azalpena": "",
       "mota": "musika",
@@ -135531,6 +134979,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "ac0030b6"
+    },
+    {
+      "ekitaldia": "Cuentacuentos: Rosa María Martínez \"TXONTXONGILOAK: ELEFANTE BITXI BAT",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-29",
+      "hasiera_ordua": "12:00",
+      "lekua": {
+        "non": "Casa de Cultura Ibaigane en Basauri",
+        "herria": "Basauri",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2355111178502,
+          -2.88803100585937
+        ]
+      },
+      "prezioa": 0,
+      "url": "https://www.instagram.com/p/DhST0Ugs3PP",
+      "irudiaren_url": "/contenidos/evento/2026122312151552/es_def/images/ebb.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "edb5d043"
     },
     {
       "ekitaldia": "Bertso saioa: Miren Amuriza, Ekhiñe Zapiain",
@@ -136325,6 +135797,30 @@
       "id": "dc73fe85"
     },
     {
+      "ekitaldia": "MONÓLOGOS: Txiki, Antton Telleria eta Jon Plazaola",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-29",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Doka Kafe Antzokia",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.312694,
+          -2.001533
+        ]
+      },
+      "prezioa": 12.0,
+      "url": "https://www.doka.eus/agenda/bakarrizketa-saioa-txiki-antton-telleria-eta-jon-plazaola-9201d927",
+      "irudiaren_url": "/contenidos/evento/2026122310201827/es_def/images/Untitled5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e1649681"
+    },
+    {
       "ekitaldia": "Elurretako erregina",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -136707,6 +136203,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "88908d05"
+    },
+    {
+      "ekitaldia": "Neguarentzako sua",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-30",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Biblioteca de Atxondo",
+        "herria": "Atxondo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.130342,
+          -2.585079
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2026/12/30/neguarentzako-sua-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122312080479/es_def/images/2026122312080479DorletaKortazar17980240848447526611.png",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "1c95b116"
     },
     {
       "ekitaldia": "Gabonak Arte 2026: \"Semaforoa",
@@ -137117,6 +136637,30 @@
       "id": "f2aa6a18"
     },
     {
+      "ekitaldia": "Ipotxak, Arkale eta Mogambo Punk Brigade",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-31",
+      "hasiera_ordua": "01:00",
+      "lekua": {
+        "non": "Sala Mogambo",
+        "herria": "Pasaia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3234254500733,
+          -1.93700551986694
+        ]
+      },
+      "prezioa": 10.0,
+      "url": "https://musikazuzenean.eus/ekitaldia/ipotxak-arkale-mogambo-punk-brigade",
+      "irudiaren_url": "/contenidos/evento/2026122310525398/es_def/images/Untitled5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0d449fef"
+    },
+    {
       "ekitaldia": "Dantza Plazetan 2026: Ondalan Erraldoien Konpartsa",
       "azalpena": "",
       "mota": "dantza",
@@ -137403,6 +136947,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "4dd39bd4"
+    },
+    {
+      "ekitaldia": "Go!azen 13.0",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Itsas Etxea Auditoriuma",
+        "herria": "Hondarribia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.367699,
+          -1.792988
+        ]
+      },
+      "prezioa": 5.0,
+      "url": "https://tickets.kutxabank.es/#/es/detalle/20270102GOAZEN@Janto_KB/ITSAS/",
+      "irudiaren_url": "/contenidos/evento/2026122312021482/es_def/images/46.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "9586103b"
     },
     {
       "ekitaldia": "Zimurren artean kontukontari",
@@ -138603,6 +138171,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "714f9117"
+    },
+    {
+      "ekitaldia": "Tretatxu",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-03",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Itsas Etxea Auditoriuma",
+        "herria": "Hondarribia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.367699,
+          -1.792988
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://tickets.kutxabank.es/#/es/detalle/20270103TRETATXU@Janto_KB/ITSAS/",
+      "irudiaren_url": "/contenidos/evento/2026122312032456/es_def/images/4.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0d82397e"
     },
     {
       "ekitaldia": "Muxin eta Zapotxin: \"Baserritarrak",
@@ -140525,6 +140117,30 @@
       "id": "d8637cc7"
     },
     {
+      "ekitaldia": "Ecstatic Dance Donostia: \"CELEBRATION",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "17:30",
+      "lekua": {
+        "non": "Manteo Kiroldegia",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.325113533267626,
+          -1.9683229923221957
+        ]
+      },
+      "prezioa": 20.0,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/09/ecstatic-dance-donostia-celebration-/webkklik00-detalle/es/",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "549ec631"
+    },
+    {
       "ekitaldia": "Egunen batean",
       "azalpena": "",
       "mota": "antzerkia",
@@ -140883,6 +140499,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "d5767223"
+    },
+    {
+      "ekitaldia": "Dantza plaza",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "19:30",
+      "lekua": {
+        "non": "Plaza San Nicolás",
+        "herria": "Getxo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.362286,
+          -3.012567
+        ]
+      },
+      "prezioa": null,
+      "url": "https://getxo/-kultura.eus/es/agenda/dantza-plaza-26",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "3902cc5c"
     },
     {
       "ekitaldia": "Nafarroa 1512, Sembrando Kaos eta Ostikoka",
@@ -142685,6 +142325,30 @@
       "id": "4b1ccac0"
     },
     {
+      "ekitaldia": "On Puskak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-14",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Itsas Etxea Auditoriuma",
+        "herria": "Hondarribia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.367699,
+          -1.792988
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://tickets.kutxabank.es/#/es/detalle/20270114ONPUSKAK@Janto_KB/ITSAS/",
+      "irudiaren_url": "/contenidos/evento/2026122312052963/es_def/images/5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "2539ab6b"
+    },
+    {
       "ekitaldia": "Brrrk",
       "azalpena": "",
       "mota": "musika",
@@ -142995,6 +142659,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "3245e6b6"
+    },
+    {
+      "ekitaldia": "Euskaldungak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-15",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Teatro Coliseo",
+        "herria": "Eibar",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1859895526333,
+          -2.46851205825805
+        ]
+      },
+      "prezioa": 7.0,
+      "url": "https://tickets.kutxabank.es/#/es/detalle/20270115@Janto_KB/EIBAR/",
+      "irudiaren_url": "/contenidos/evento/2026122311565715/es_def/images/2025111212594053euskaldungak17629487805973991810.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0d871c67"
     },
     {
       "ekitaldia": "Euskadiko Orkestra 2026/27: \"BACH INSPIRAZIO",
@@ -143787,6 +143475,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "feb3d399"
+    },
+    {
+      "ekitaldia": "Muguruza FM 40 Tour",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-16",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Itsas Etxea Auditoriuma",
+        "herria": "Hondarribia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.367699,
+          -1.792988
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://tickets.kutxabank.es/#/es/detalle/20270116FM40@Janto_KB/ITSAS/",
+      "irudiaren_url": "/contenidos/evento/2026122312071136/es_def/images/6.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "819e93f4"
     },
     {
       "ekitaldia": "Josetxu Piperrak, Manifa eta Shock",
@@ -145565,6 +145277,30 @@
       "id": "1cf71239"
     },
     {
+      "ekitaldia": "On Puskak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-22",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Herriko Antzokia",
+        "herria": "Elgoibar",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2169,
+          -2.41041
+        ]
+      },
+      "prezioa": 8.0,
+      "url": "https://herrikoantzokia.eus/bravo/on-puskak",
+      "irudiaren_url": "/contenidos/evento/2026122313321247/es_def/images/5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "20aa8305"
+    },
+    {
       "ekitaldia": "Eskailerapekoa",
       "azalpena": "",
       "mota": "antzerkia",
@@ -146067,6 +145803,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "e1999513"
+    },
+    {
+      "ekitaldia": "Go!azen 13.0",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Teatro Coliseo",
+        "herria": "Eibar",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1859895526333,
+          -2.46851205825805
+        ]
+      },
+      "prezioa": 8.5,
+      "url": "https://tickets.kutxabank.es/#/es/ver-recinto/EIBAR@Janto_KB",
+      "irudiaren_url": "/contenidos/evento/2026122311584688/es_def/images/46.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "46a667e6"
     },
     {
       "ekitaldia": "Bidutzi",
@@ -146979,6 +146739,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "ddc9828a"
+    },
+    {
+      "ekitaldia": "OIER ZUÑIGA: \"Apolo - edo izan zitezkeen istorioak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-24",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Escuela Navarra de Teatro",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.817486,
+          -1.640935
+        ]
+      },
+      "prezioa": 12.0,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/24/oier-zuniga-apolo-edo-izan-zitezkeen-istorioak-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122312262589/es_def/images/2026122312262589oierzunigaapolo.foto117980251859555014133.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "540570bf"
     },
     {
       "ekitaldia": "Ciclo Bernaola 2026-2027: Punchclock",
@@ -148323,6 +148107,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "0ed66c04"
+    },
+    {
+      "ekitaldia": "Porrotx, Marimotots, Pupu eta Lore: \"Musu bete urte",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-29",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Sondikako Kultur Etxea",
+        "herria": "Sondika",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.29666742335,
+          -2.92343616485595
+        ]
+      },
+      "prezioa": 6.0,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/29/porrotx-marimotots-pupu-eta-lore-musu-bete-urte-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122307580918/es_def/images/54.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4aea083b"
     },
     {
       "ekitaldia": "Lucia di Lammermoor",
@@ -151011,6 +150819,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "0015f23e"
+    },
+    {
+      "ekitaldia": "Dantza plaza",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-06",
+      "hasiera_ordua": "19:30",
+      "lekua": {
+        "non": "Plaza Santa Eugenia (Romo)",
+        "herria": "Getxo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.362286,
+          -3.012567
+        ]
+      },
+      "prezioa": null,
+      "url": "https://getxo/-kultura.eus/es/agenda/dantza-plaza-25",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "7e55a590"
     },
     {
       "ekitaldia": "Motown",
@@ -157803,6 +157635,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "8da6b768"
+    },
+    {
+      "ekitaldia": "Mozarten eskutik",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-06",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Muxikebarri",
+        "herria": "Getxo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.362286,
+          -3.012567
+        ]
+      },
+      "prezioa": 8.0,
+      "url": "https://getxo/-kultura.eus/es/agenda/mozarten-eskutik",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "1bbe6c95"
     },
     {
       "ekitaldia": "Umore 2027: \"Euskomedians: aialen Sorzabalbere, Julen Portillo eta María Blanco",
