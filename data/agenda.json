@@ -1,396 +1,12 @@
 {
   "meta": {
-    "noiz_eguneratua": "2026-12-27T12:51:10.983092+00:00",
-    "ekitaldi_kopurua": 6841,
+    "noiz_eguneratua": "2026-12-28T15:19:55.531374+00:00",
+    "ekitaldi_kopurua": 6826,
     "iturriak": [
       "kulturklik.eus"
     ]
   },
   "ekitaldiak": [
-    {
-      "ekitaldia": "Eszena Kalera 2026: \"Tavole",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "11:00",
-      "lekua": {
-        "non": "Plaza Uzturre (Matiko)",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.26854,
-          -2.92413
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturabarrutik.eus/programa/eszena-kalera-2026",
-      "irudiaren_url": "/contenidos/evento/2026090110465383/es_def/images/19.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ccbed921"
-    },
-    {
-      "ekitaldia": "Presentación de libro: \"Ortupoemak\" (Leire Bilbao, Yolanda Mosquera)",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "11:00",
-      "lekua": {
-        "non": "Biblioteca Municipal Central de San Sebastián",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.321573,
-          -1.985084
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/09/28/presentacion-de-libro-ortupoemak-leire-bilbao-yolanda-mosquera-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092311144253/es_def/images/18.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "24ff5314"
-    },
-    {
-      "ekitaldia": "Reto lector: \"Lagun minak",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "11:00",
-      "lekua": {
-        "non": "Biblioteca de Soraluze",
-        "herria": "Soraluze-Placencia de las Armas",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.174136889598,
-          -2.41319417953491
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.soraluze.eus/eu/agenda/irakurketa-erronka-lagun-minak",
-      "irudiaren_url": "/contenidos/evento/2026093009032523/es_def/images/image480543e5e84a4a581f96626fa09cc3d6702.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "9cf87e71"
-    },
-    {
-      "ekitaldia": "Fiestas de Igantzi 2026: Bertso bazkaria: Iban Urdangarin, Iker Zubeldia",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "14:00",
-      "lekua": {
-        "non": "Baratzondo Jubilatuen Elkartea",
-        "herria": "Igantzi",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          43.2253,
-          -1.70048
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-09-28-igantzi-lagun-artekoa",
-      "irudiaren_url": "/contenidos/evento/2026090105024904/es_def/images/ikerzubeldia.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "b8b0114b"
-    },
-    {
-      "ekitaldia": "CLUB DE LECTURA INFANTIL: sesión de presentación",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "16:45",
-      "lekua": {
-        "non": "Biblioteca Municipal",
-        "herria": "Legazpi",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.05021895005582,
-          -2.3335722887120385
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.legazpi.eus/es/legazpi/vive/agenda/eventodetalle/1728/-/club-de-lectura-infantil-sesion-de-presentacion",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "9a979d52"
-    },
-    {
-      "ekitaldia": "Club De Lectura Infantil",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "16:45",
-      "lekua": {
-        "non": "Biblioteca Municipal",
-        "herria": "Legazpi",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.05021895005582,
-          -2.3335722887120385
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.legazpi.eus/es/legazpi/vive/agenda/eventodetalle/1728/-/club-de-lectura-infantil",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "4b471fcd"
-    },
-    {
-      "ekitaldia": "Irakurketa Txokoa. Gurasoak Ere Ipuin Kontalari (3-6 Urte)",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "17:30",
-      "lekua": {
-        "non": "Biblioteca Municipal de Zarauz Sanz Enea",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2857734750049,
-          -2.1691882610321
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/09/28/irakurketa-txokoa-gurasoak-ere-ipuin-kontalari-3-6-urte-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026082710521759/es_def/images/2026082710521759irakurketatxokoamiriammendoza217878207376379332929.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "606ee188"
-    },
-    {
-      "ekitaldia": "Porrotx, Marimotots, Pupu eta Lore: \"Zerua lapurtu dute",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Behe Nafarroa plaza",
-        "herria": "Aoiz/Agoitz",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.784378,
-          -1.382685
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.katxiporreta.eus/eu/agenda/agoitz-nafarroa-1800-4",
-      "irudiaren_url": "/contenidos/evento/2026062913410633/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3e3fbfc5"
-    },
-    {
-      "ekitaldia": "Passion for Knowledge 2026: Sesiones Públicas del Festival",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Viktoria Eugenia antzokia",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.322737378611755,
-          -1.9807223419556481
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.victoriaeugenia.eus/es/agenda-entradas/3-sesiones-publicas-del-festival-passion-for-knowledge?ide=43284",
-      "irudiaren_url": "/contenidos/evento/2026091505032345/es_def/images/41.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3ea5f840"
-    },
-    {
-      "ekitaldia": "Fiestas San Miguel 2026 de Aoiz/Agoiz: Porrotx, Marimotots, Pupu eta Lore: \"Zerua lapurtu dute",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Plaza del Mercado",
-        "herria": "Aoiz/Agoitz",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.784378,
-          -1.382685
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/Ddi6WmdDEjG?stkn=MXE2OHdoYWs4dHhzZw==",
-      "irudiaren_url": "/contenidos/evento/2026092209484641/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "d805d075"
-    },
-    {
-      "ekitaldia": "Donostia Zinemaldia en Azkuna Zentroa 2026: \"Iñurri Itsuak",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Azkuna zentroa",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.259799744293,
-          -2.93714761734008
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://www.azkunazentroa.eus/es/actividad/zinemaldia-2026-igor-legarreta-inurri-itsuak",
-      "irudiaren_url": "/contenidos/evento/2026090212305923/es_def/images/40.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "20aa8824"
-    },
-    {
-      "ekitaldia": "Sesiones participativas de información para ayudar a recrear el Mural: \" En la cresta de la arruga",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Taller Werckmeister (calle Puerto de Herrera s/n)",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.86005,
-          -2.67011
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_403c6efd_1a060523712__2718",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a52896f8"
-    },
-    {
-      "ekitaldia": "Euskadiko Orkestra 2026/27: \"Mahler 2: Berpizkundea",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Conservatorio de Música Jesús Guridi",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8561791440269,
-          -2.67860412597656
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_48bdc1a8_19f36b236ee__76a0",
-      "irudiaren_url": "/contenidos/evento/2026070705024330/es_def/images/65.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "92f98b1e"
-    },
-    {
-      "ekitaldia": "Bertso ekitaldi berezia: Eli Pagola, Maddi Ane Txoperena Manex Pagola",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Matxo bodega",
-        "herria": "Urnieta",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2473,
-          -1.99084
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-09-28-urnieta-berezia",
-      "irudiaren_url": "/contenidos/evento/2026090105025564/es_def/images/elipagola.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "8de5d139"
-    },
-    {
-      "ekitaldia": "Euskadiko Orkestra: \"Mahler 2: Resurrección",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Conservatorio de Música Jesús Guridi",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8561791440269,
-          -2.67860412597656
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_48bdc1a8_19f36b236ee__76a0",
-      "irudiaren_url": "/contenidos/evento/2026070705024330/es_def/images/65.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c09afabf"
-    },
-    {
-      "ekitaldia": "Fiestas de Oñati 2026: ODIK SHOW",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-09-28",
-      "hasiera_ordua": "20:15",
-      "lekua": {
-        "non": "Txosnagune",
-        "herria": "Oñati",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.032888,
-          -2.411348
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.xn/--oati-gqa.eus/eu/agenda/onatiko-jaixak/jaixetako-egitaraua.pdf",
-      "irudiaren_url": "/contenidos/evento/2026092210585725/es_def/images/images1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "74a127ea"
-    },
     {
       "ekitaldia": "40 años construyendo convivencia",
       "azalpena": "",
@@ -131523,6 +131139,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "e1649681"
+    },
+    {
+      "ekitaldia": "Navidad 2026-2027 en Llodio: Antonio Oyarzabal: \"De vuelta a Casa",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2026-12-29",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Casino",
+        "herria": "Laudio/Llodio",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          43.143332,
+          -2.962985
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.zuin.net/event/herri-eguberri-2026-2027-1229?lang=es",
+      "irudiaren_url": "/contenidos/evento/2026122709263007/es_def/images/Untitled8.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "66abd451"
     },
     {
       "ekitaldia": "Elurretako erregina",
