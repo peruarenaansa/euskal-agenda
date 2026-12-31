@@ -1,876 +1,12 @@
 {
   "meta": {
-    "noiz_eguneratua": "2026-12-30T13:34:11.675335+00:00",
-    "ekitaldi_kopurua": 6942,
+    "noiz_eguneratua": "2026-12-31T13:48:15.226210+00:00",
+    "ekitaldi_kopurua": 7013,
     "iturriak": [
       "kulturklik.eus"
     ]
   },
   "ekitaldiak": [
-    {
-      "ekitaldia": "BDCC Ostegunak",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "10:00",
-      "lekua": {
-        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
-        "herria": "Irun",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.338391,
-          -1.78899
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.irun.org/es/noticias/actualidad-municipal/21721-el-cba-acogera-el-1-de-octubre-la-iniciativa-bdcc-ostegunak-dedicada-al-trabajo-en-red-y-las-colaboraciones-estrategicas",
-      "irudiaren_url": "/contenidos/evento/2026092511103969/es_def/images/CONFE.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "58d1279f"
-    },
-    {
-      "ekitaldia": "Teselak · Quiére-Te Bonito",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "11:00",
-      "lekua": {
-        "non": "Teatro Principal de Donostia (Antzoki Zaharra)",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3227424959934,
-          -1.98565006256103
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/eu/agenda/teselak-quiere-bonito",
-      "irudiaren_url": "/contenidos/evento/2026092823003684/es_def/images/2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ecb60e20"
-    },
-    {
-      "ekitaldia": "Voluntades anticipadas",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "12:00",
-      "lekua": {
-        "non": "Loiola K.E.",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/es/agenda/voluntades-anticipadas",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "b8f50af2"
-    },
-    {
-      "ekitaldia": "Presentación de libro: \"Bizitza baten txantalak, andre bat lurrari emana",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Pelaioenea",
-        "herria": "Usurbil",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.270681,
-          -2.049821
-        ]
-      },
-      "prezioa": null,
-      "url": "https://usurbilkultura.eus/eu/ikuskizunak/bizitza-baten-txantalak-andre-bat-lurrari-emana-onintza-einbeitaren-liburu-aurkezpena",
-      "irudiaren_url": "/contenidos/evento/2026090909303141/es_def/images/16.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "28c187d8"
-    },
-    {
-      "ekitaldia": "Presentación de libro: \"BIZITZA BATEN TXATALAK",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Pelaioenea",
-        "herria": "Usurbil",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.271382,
-          -2.049934
-        ]
-      },
-      "prezioa": null,
-      "url": "https://usurbilkultura.eus/eu/ikuskizunak/bizitza-baten-txantalak-andre-bat-lurrari-emana-onintza-einbeitaren-liburu-aurkezpena",
-      "irudiaren_url": "/contenidos/evento/2026090913422525/es_def/images/55.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "75d7bdf7"
-    },
-    {
-      "ekitaldia": "Passion for Knowledge 2026: Sesiones Públicas del Festival",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Viktoria Eugenia antzokia",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.victoriaeugenia.eus/es/agenda-entradas/3-sesiones-publicas-del-festival-passion-for-knowledge?ide=43324",
-      "irudiaren_url": "/contenidos/evento/2026091505034357/es_def/images/39.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0780c076"
-    },
-    {
-      "ekitaldia": "Mesa redonda: \"Euskal Manga en euskera",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Espacio Cultural Azebarri",
-        "herria": "Getxo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.348397,
-          -3.008578
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/01/mesa-redonda-euskal-manga-en-euskera-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092913513248/es_def/images/54.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c65b0899"
-    },
-    {
-      "ekitaldia": "Paiva & Talavera",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Gibelurdin Taberna (Loiola)",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.donostiakultura.eus/es/agenda/talavera-paiva",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "35cc23d4"
-    },
-    {
-      "ekitaldia": "Donostia Zinemaldia en Azkuna Zentroa 2026: \"TANGLES",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Azkuna zentroa",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.259799744293,
-          -2.93714761734008
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://www.azkunazentroa.eus/es/actividad/zinemaldia-2026-leah-nelson-tangles",
-      "irudiaren_url": "/contenidos/evento/2026090212451298/es_def/images/43.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "246f13df"
-    },
-    {
-      "ekitaldia": "Erotik, berotik, zerotik",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Biblioteca de Hernani",
-        "herria": "Hernani",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.266831321965,
-          -1.97675585746765
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kultura.hernani.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFES=null",
-      "irudiaren_url": "/contenidos/evento/2026090814415370/es_def/images/3432432.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "83e8bc35"
-    },
-    {
-      "ekitaldia": "Jon Sarasua: \"Kultura, irekidura eta elkarrizketa",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Portalea",
-        "herria": "Eibar",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.184229,
-          -2.469582
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/01/jon-sarasua-kultura-irekidura-eta-elkarrizketa-/webkklik00-detalle/es/",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "78b5f2f9"
-    },
-    {
-      "ekitaldia": "BAFI \"Etxeko loturak",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Salón de actos KMK (Convento de Santa Teresa)",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3239,
-          -1.98707
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kmk.gipuzkoa.eus/es/agenda/evento?entryId=90057353",
-      "irudiaren_url": "/contenidos/evento/2026092413191764/es_def/images/30.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "36488610"
-    },
-    {
-      "ekitaldia": "Hitz Andana 2026: \"Erotik, berotik, zerotik",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Biblioteca de Hernani",
-        "herria": "Hernani",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.266831321965,
-          -1.97675585746765
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kultura.hernani.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFES=null",
-      "irudiaren_url": "/contenidos/evento/2026090814415370/es_def/images/3432432.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c50985a6"
-    },
-    {
-      "ekitaldia": "Actividad familiar: Espacios verdes, lugares de silencio",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Ataria",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8462303,
-          -2.6744884
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=EVREPP_000235",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "56934398"
-    },
-    {
-      "ekitaldia": "Geuretik sortuak: \"Lau haizeetara",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Leitzako Herri Aretoa",
-        "herria": "Leitza",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          43.0782140118795,
-          -1.91591262817382
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturaleitza.eus/actua/film-laburrak-2",
-      "irudiaren_url": "/contenidos/evento/2026092910493485/es_def/images/32332432.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "f6c6deb9"
-    },
-    {
-      "ekitaldia": "Bewitched eta Mork",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Sala Groove",
-        "herria": "Portugalete",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.313727,
-          -3.031716
-        ]
-      },
-      "prezioa": 18.0,
-      "url": "https://estudiosgroove.es/session/bewitched-mork",
-      "irudiaren_url": "/contenidos/evento/2026041415144385/es_def/images/56.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0b8efc96"
-    },
-    {
-      "ekitaldia": "Puppetmastaz (Atabal, Biarritz)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Atabal",
-        "herria": "Biarritz",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.4599592774731,
-          -1.539888381958
-        ]
-      },
-      "prezioa": 23.0,
-      "url": "https://www.atabal/-biarritz.fr/agenda/concerts/puppetmastaz-jeudi-01-octobre-2026",
-      "irudiaren_url": "/contenidos/evento/2026061610412327/es_def/images/31.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2dac8edf"
-    },
-    {
-      "ekitaldia": "Bilbao Orkestra Sinfonikoa : \"Murmullos del bosque (BOS)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Euskalduna jauregia",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.266966,
-          -2.944419
-        ]
-      },
-      "prezioa": 15.0,
-      "url": "https://www.bilbaorkestra.eus/conciertos/murmullos-del-bosque",
-      "irudiaren_url": "/contenidos/evento/2026090714093833/es_def/images/bos1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "aadedd48"
-    },
-    {
-      "ekitaldia": "La Música del Silencio: Concierto Banda Municipal & Coral Manuel Iradier",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Catedral de Santa María",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.85083273588861,
-          -2.672228157443891
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u5d7a1587_19d6b4b63bd__4897",
-      "irudiaren_url": "/contenidos/evento/2026091005013755/es_def/images/28.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "70e49b55"
-    },
-    {
-      "ekitaldia": "Gazteizko Irakurle Kluba 2026-2027: Miren Narbaiza & Danele Sarriugarte: \"Kaixo Karis",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Casa de Cultura Ignacio Aldecoa",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8435625300317,
-          -2.67482757568359
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturaetxea.araba.eus/es/-/presentacion-del-programa-26-27-del-gazteizko-irakurle-kluba-gik-",
-      "irudiaren_url": "/contenidos/evento/2026092513495470/es_def/images/IMG3466.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "de705248"
-    },
-    {
-      "ekitaldia": "Fiestas de San Francisco 2026 en Bilbao: \"Zergatik panpox",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "SAREAN - Asociación Cultural Espacio Plaza",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.256338347241,
-          -2.92756676673889
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DdqkUEYiKLz?stkn=b2N1cXJ6emNoaGds",
-      "irudiaren_url": "/contenidos/evento/2026092809171656/es_def/images/ZergatikpanpoxFilmearenargazkia34160SilviaEuskadikoFilmategiaFilmotecaVasca992x7191.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "04a3c95f"
-    },
-    {
-      "ekitaldia": "Donostia Zinemaldia 2026 en Pamplona: \"Azken Agurra",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Golem Baiona",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.8136939929315,
-          -1.66009426116943
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.golem.es/golem/pelicula/SSPNAAZKEN",
-      "irudiaren_url": "/contenidos/evento/2026092814542862/es_def/images/32.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "09c14091"
-    },
-    {
-      "ekitaldia": "Lohi gorria",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Muxikebarri",
-        "herria": "Getxo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.362286,
-          -3.012567
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://getxo/-kultura.eus/es/getxo-eszena-2026/lohi-gorria",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e234f630"
-    },
-    {
-      "ekitaldia": "Lipe Court",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Altxerri Jazz Club",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.322711275052,
-          -1.98122978210449
-        ]
-      },
-      "prezioa": null,
-      "url": "https://altxerri.com/",
-      "irudiaren_url": "/contenidos/evento/2026082709404720/es_def/images/55.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "38be2139"
-    },
-    {
-      "ekitaldia": "Moseholm / Tazelaar / Artved / Andersen Quartet",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Jazzon aretoa",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.25387,
-          -2.92286
-        ]
-      },
-      "prezioa": 23.0,
-      "url": "https://jazzonaretoa.com/evento/moseholm-tazelaar-artved-andersen-quartet",
-      "irudiaren_url": "/contenidos/evento/2026091607475699/es_def/images/6.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e4e7d0ea"
-    },
-    {
-      "ekitaldia": "El Saguaro",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Bonberenea",
-        "herria": "Tolosa",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.135511,
-          -2.081453
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.bonberenea.com/es/agenda/d/urriko-agenda-2",
-      "irudiaren_url": "/contenidos/evento/2026091611205437/es_def/images/images6.jfif",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "778fa1d8"
-    },
-    {
-      "ekitaldia": "Getxo Eszena 2026: \"Lohi gorria",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Muxikebarri - Centro de Arte, Cultura y Congresos de Getxo",
-        "herria": "Getxo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.351504,
-          -3.013059
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://getxo/-kultura.eus/es/getxo-eszena-2026/lohi-gorria",
-      "irudiaren_url": "/contenidos/evento/2026072905033132/es_def/images/88.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "42ed4aee"
-    },
-    {
-      "ekitaldia": "Txisteratik 2026: \"Etorri eta ikus",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Haginpe taberna",
-        "herria": "Azpeitia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.183900834486366,
-          -2.2654151916503906
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturaz.eus/agenda/txisteratik-etorri-eta-ikusi",
-      "irudiaren_url": "/contenidos/evento/2026092313502395/es_def/images/0b308386c3d14b8fbc92c1057442cbd9.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "f9149912"
-    },
-    {
-      "ekitaldia": "Beire",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:15",
-      "lekua": {
-        "non": "Bilboko kafe antzokia",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2637844046885,
-          -2.92798519134521
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.kafeantzokia.eus/es/agenda/beire-kutxabeltza-urria2026-kafeantzokia",
-      "irudiaren_url": "/contenidos/evento/2026082009361325/es_def/images/77.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "da9bb52f"
-    },
-    {
-      "ekitaldia": "Alondra Bentley",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Dabadaba",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3154482579131,
-          -1.97590884649663
-        ]
-      },
-      "prezioa": 12.0,
-      "url": "https://dabadabass.com/event/alondra-bentley-4208/register",
-      "irudiaren_url": "/contenidos/evento/2026081812404893/es_def/images/58.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e7ac7d25"
-    },
-    {
-      "ekitaldia": "Willy Haroun's Jazz Night",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Azkena",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.263603,
-          -2.929774
-        ]
-      },
-      "prezioa": 23.0,
-      "url": "https://azkena.eus/1-de-octubre-willy-haroun",
-      "irudiaren_url": "/contenidos/evento/2026090713382131/es_def/images/54.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "46f73605"
-    },
-    {
-      "ekitaldia": "EL SONIDO DE LA CAÍDA\" (Mascha Schilinski) eta \"Gure bigarren garuna\" (cortometraje)",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Leidor Aretoa",
-        "herria": "Tolosa",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.135738813317,
-          -2.0759117603302
-        ]
-      },
-      "prezioa": 4.3,
-      "url": "https://agenda.tolosa.eus/eu/ekitaldia/el-sonido-de-la-caida-zine-foruma-gure-bigarren-garuna-laburmetraia-e8160",
-      "irudiaren_url": "/contenidos/evento/2026092908372070/es_def/images/202609281657401790607460.8242Elsonid1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e64b30ba"
-    },
-    {
-      "ekitaldia": "Cineclub de Ermua: \"Cinco segundos",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Ermua Antzokia",
-        "herria": "Ermua",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.18602,
-          -2.500759
-        ]
-      },
-      "prezioa": 4.15,
-      "url": "https://www.ermua.eus/es/agenda/cinco-segundos-vos-cine-club",
-      "irudiaren_url": "/contenidos/evento/2026093008105779/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3ce63a9f"
-    },
-    {
-      "ekitaldia": "An Tec'H eta Adur",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Hiruputzu Gaztetxea",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.28239740750608,
-          -2.1646764037467903
-        ]
-      },
-      "prezioa": null,
-      "url": "https://musikazuzenean.eus/ekitaldia/an-tech-adur",
-      "irudiaren_url": "/contenidos/evento/2026092413250010/es_def/images/Proyectonuevo8.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0e5086e9"
-    },
-    {
-      "ekitaldia": "Chicos De Nazca",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "La Atalaia del Gardoki",
-        "herria": "Sopela",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.38549,
-          -2.97079
-        ]
-      },
-      "prezioa": 12.0,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/01/chicos-de-nazca-psych-rock-from-chile-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092808364932/es_def/images/images.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a941fb5c"
-    },
-    {
-      "ekitaldia": "Itsasoa (coro)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-01",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Iglesia",
-        "herria": "Saint-Jean-de-Luz",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.3878675,
-          -1.660283
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/itsasoa-12",
-      "irudiaren_url": "/contenidos/evento/2026092905001113/es_def/images/Coro.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "21af8a25"
-    },
     {
       "ekitaldia": "Adin-Adin egitasmoa: Bertso saioa: Ekhiñe Zapiain, Julen Zelaieta",
       "azalpena": "",
@@ -131213,6 +130349,30 @@
       "id": "0d449fef"
     },
     {
+      "ekitaldia": "JoLabs",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2026-12-31",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/jolabs-13",
+      "irudiaren_url": "/contenidos/evento/2026120105063526/es_def/images/70.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "bb78c599"
+    },
+    {
       "ekitaldia": "Dantza Plazetan 2026: Ondalan Erraldoien Konpartsa",
       "azalpena": "",
       "mota": "dantza",
@@ -131283,6 +130443,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "5ba59ad8"
+    },
+    {
+      "ekitaldia": "Luryart: \"Concierto de Año Nuevo",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-01",
+      "hasiera_ordua": "12:00",
+      "lekua": {
+        "non": "Iglesia de Cristo Rey",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.806572,
+          -1.65082454681396
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/01/luryart-concierto-de-ano-nuevo-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026123008382018/es_def/images/5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "171543da"
     },
     {
       "ekitaldia": "Ronda De San Nicolás, El 2 De Diciembre Y Último Ensayo, El 1 De Diciembre En Musika Eskola",
@@ -131549,6 +130733,78 @@
       "id": "9586103b"
     },
     {
+      "ekitaldia": "Charlie supertxakurra",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Centro Cultural Areria",
+        "herria": "Lazkao",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.0319137019832,
+          -2.18842506408691
+        ]
+      },
+      "prezioa": 3.47,
+      "url": "https://lazkaozinema.sacatuentrada.es/es/detalles/charlie-el-superperro-18",
+      "irudiaren_url": "/contenidos/evento/2026123010524917/es_def/images/11.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f004b125"
+    },
+    {
+      "ekitaldia": "Gungo eta harpetar jokoak",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Casa de Cultura de Oñati",
+        "herria": "Oñati",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.0325410985491,
+          -2.41074800491333
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://onatikultura.sacatuentrada.es/es/detalles/gungo-y-los-juegos-cavernicolas-23",
+      "irudiaren_url": "/contenidos/evento/2026123010561916/es_def/images/2.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "260add0a"
+    },
+    {
+      "ekitaldia": "Charlie supertxakurra",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Amaia Antzokia",
+        "herria": "Arrasate / Mondragón",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.066589,
+          -2.487
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/02/charlie-supertxakurra-arrasate-/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026123011111144/es_def/images/76.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "323279f8"
+    },
+    {
       "ekitaldia": "Zimurren artean kontukontari",
       "azalpena": "",
       "mota": "antzerkia",
@@ -131739,6 +130995,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "c000971e"
+    },
+    {
+      "ekitaldia": "Albiste Okerrak",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "3 tabernaren aurreko plaza",
+        "herria": "Tolosa",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.133623844452686,
+          -2.0773279666888502
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/01/02/albiste-okerrak/webkklik00-detalle/es/",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "daa1519c"
     },
     {
       "ekitaldia": "Gabonak Arte 2026: \"ÁKRI",
@@ -132749,6 +132029,30 @@
       "id": "2c1dc37a"
     },
     {
+      "ekitaldia": "Momonsters: Gabonetako filma",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-03",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 3.0,
+      "url": "https://azkoitia.eus/es/agenda/cartelera/momonsters-euskaraz/2027-01-03-17-00",
+      "irudiaren_url": "/contenidos/evento/2026123008461161/es_def/images/99.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a07c5183"
+    },
+    {
       "ekitaldia": "Atearen bestaldean",
       "azalpena": "",
       "mota": "antzerkia",
@@ -133661,6 +132965,30 @@
       "id": "717bfb58"
     },
     {
+      "ekitaldia": "MÚSICA EN LA CALLE: Coro Claustrum Armonicum",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-04",
+      "hasiera_ordua": "19:30",
+      "lekua": {
+        "non": "Plaza de los Celedones de Oro",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.845984,
+          -2.671541
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_7bd09b19_1a2c0ebea99__4fc1",
+      "irudiaren_url": "/contenidos/evento/2026123005010666/es_def/images/Abesbatza.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "b3d06178"
+    },
+    {
       "ekitaldia": "Johan Strauss\" - Gran Concierto de Año Nuevo",
       "azalpena": "",
       "mota": "musika",
@@ -134187,6 +133515,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "6e2d6dbb"
+    },
+    {
+      "ekitaldia": "Ignite, HERTX eta ERALDATZEN",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-06",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "Dabadaba",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3154482579131,
+          -1.97590884649663
+        ]
+      },
+      "prezioa": 23.0,
+      "url": "https://dabadabass.com/event/la-mare-4097/register",
+      "irudiaren_url": "/contenidos/evento/2026110213534378/es_def/images/72.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "ca1c6fdc"
     },
     {
       "ekitaldia": "Liburu Baby Kluba",
@@ -135173,6 +134525,30 @@
       "id": "fa329431"
     },
     {
+      "ekitaldia": "Momonsters: Gabonetako filma",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "16:45",
+      "lekua": {
+        "non": "Biteri kultur etxea",
+        "herria": "Hernani",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2666047615698,
+          -1.97620868682861
+        ]
+      },
+      "prezioa": 4.4,
+      "url": "https://kultura.hernani.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFES=null",
+      "irudiaren_url": "/contenidos/evento/2026123011130577/es_def/images/99.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "feabe35f"
+    },
+    {
       "ekitaldia": "Minecraft film bat",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -135195,6 +134571,54 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "1dd2e138"
+    },
+    {
+      "ekitaldia": "Momonsters: Gabonetako filma",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Arkupe Kultur Etxea",
+        "herria": "Aretxabaleta",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.036595,
+          -2.503297
+        ]
+      },
+      "prezioa": 3.0,
+      "url": "https://aretxabaletaklik.eus/#/agenda/evento/936",
+      "irudiaren_url": "/contenidos/evento/2026123009122722/es_def/images/99.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "b810d39a"
+    },
+    {
+      "ekitaldia": "Charlie supertxakurra",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Gurea antzokia",
+        "herria": "Villabona",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1865919037657,
+          -2.05337047576904
+        ]
+      },
+      "prezioa": 4.2,
+      "url": "https://gureantzokia.sacatuentrada.es/es/detalles/charlie-el-superperro-20",
+      "irudiaren_url": "/contenidos/evento/2026123012253345/es_def/images/12.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0a918ea5"
     },
     {
       "ekitaldia": "Bidutzi",
@@ -135363,6 +134787,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "31ab1b2b"
+    },
+    {
+      "ekitaldia": "Charlie supertxakurra",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Casa de Cultura de Urduliz",
+        "herria": "Urduliz",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.376412,
+          -2.954013
+        ]
+      },
+      "prezioa": 4.15,
+      "url": "https://urduliz.sacatuentrada.es/es/detalles/charlie-el-superperro-19",
+      "irudiaren_url": "/contenidos/evento/2026123012194334/es_def/images/12.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "edc652c9"
     },
     {
       "ekitaldia": "Pantxoa eta Peio: últimos conciertos (9 y 10 enero - BEC)",
@@ -135579,6 +135027,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "7aec9e39"
+    },
+    {
+      "ekitaldia": "Errailak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-09",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 8.0,
+      "url": "https://azkoitia.eus/agenda/errailak-bigoterik-gabe-antzerki-taldea/2027-01-09-19-00",
+      "irudiaren_url": "/contenidos/evento/2026123009075828/es_def/images/8.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "68bada6f"
     },
     {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: Nadine Sierra - Gala Lírica",
@@ -137237,6 +136709,30 @@
       "id": "adc511d6"
     },
     {
+      "ekitaldia": "Interestellar 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-13",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/interestellar",
+      "irudiaren_url": "/contenidos/evento/2026123012350929/es_def/images/22.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "12355c5e"
+    },
+    {
       "ekitaldia": "Euskadiko Orkestra 2026/27: \"BACH INSPIRAZIO",
       "azalpena": "",
       "mota": "musika",
@@ -137453,6 +136949,30 @@
       "id": "e78ac16b"
     },
     {
+      "ekitaldia": "Tertulia literaria: \"Akabo",
+      "azalpena": "",
+      "mota": "hitzaldiak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-14",
+      "hasiera_ordua": "18:30",
+      "lekua": {
+        "non": "Arkupe Kultur Etxea",
+        "herria": "Aretxabaleta",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.036595,
+          -2.503297
+        ]
+      },
+      "prezioa": null,
+      "url": "https://aretxabaletaklik.eus/#/agenda/evento/735",
+      "irudiaren_url": "/contenidos/evento/2026123009172038/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "5be8e64f"
+    },
+    {
       "ekitaldia": "Zinemabarri: \"Hamnet",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -137547,6 +137067,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "19ce7229"
+    },
+    {
+      "ekitaldia": "Interestellar 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-14",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/interestellar",
+      "irudiaren_url": "/contenidos/evento/2026123012360892/es_def/images/22.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "3b7f04a7"
     },
     {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"El espíritu de la libertad",
@@ -137861,6 +137405,30 @@
       "id": "4e8b9697"
     },
     {
+      "ekitaldia": "Enperadorearen jantzi berria",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-15",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Amaia KZ",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3388503616367,
+          -1.79662942886352
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/enperadorearen-jantzi-berria",
+      "irudiaren_url": "/contenidos/evento/2026123009440134/es_def/images/104.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "428f8aa9"
+    },
+    {
       "ekitaldia": "Karla",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -138125,6 +137693,54 @@
       "id": "fdbd4d94"
     },
     {
+      "ekitaldia": "Interestellar 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-15",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/interestellar",
+      "irudiaren_url": "/contenidos/evento/2026123012365011/es_def/images/22.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a6863e9a"
+    },
+    {
+      "ekitaldia": "THE JAZZ ROOM: \"Un viaje al corazón de Nueva Orleans",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-15",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Azkena",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.263603,
+          -2.929774
+        ]
+      },
+      "prezioa": 26.5,
+      "url": "https://azkena.eus/15-de-enero-the-jazz-room",
+      "irudiaren_url": "/contenidos/evento/2026123014425450/es_def/images/24.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "da3c67ba"
+    },
+    {
       "ekitaldia": "Euskadiko Orkestra 2026/27: \"BACH INSPIRAZIO",
       "azalpena": "",
       "mota": "musika",
@@ -138267,6 +137883,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "bb7f7f94"
+    },
+    {
+      "ekitaldia": "Geuretik sortuak: \"Etxea",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-15",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 10.25,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/etxea",
+      "irudiaren_url": "/contenidos/evento/2026123009412249/es_def/images/97.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d2774e26"
     },
     {
       "ekitaldia": "Svinkels Family & Friends eta Voisins Vigilants",
@@ -138893,6 +138533,54 @@
       "id": "d6187d7d"
     },
     {
+      "ekitaldia": "Astérix: Nubiako Erreinua",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-16",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Latxartegi Aretoa",
+        "herria": "Legazpi",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.052809,
+          -2.333846
+        ]
+      },
+      "prezioa": 3.47,
+      "url": "https://lazkaozinema.sacatuentrada.es/es/detalles/asterix-el-reino-de-nubia-1",
+      "irudiaren_url": "/contenidos/evento/2026123010540237/es_def/images/94.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d7cd856a"
+    },
+    {
+      "ekitaldia": "Astérix: Nubiako Erreinua",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-16",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Zelai Arizti Aretoa",
+        "herria": "Zumarraga",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.0898580605163,
+          -2.31420993804931
+        ]
+      },
+      "prezioa": 4.2,
+      "url": "https://zelaiarizti.sacatuentrada.es/es/detalles/asterix-el-reino-de-nubia-10",
+      "irudiaren_url": "/contenidos/evento/2026123012281810/es_def/images/14.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "795cbfb8"
+    },
+    {
       "ekitaldia": "Enperadorearen jantzi berria",
       "azalpena": "",
       "mota": "antzerkia",
@@ -139107,6 +138795,54 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "819e93f4"
+    },
+    {
+      "ekitaldia": "Bi palillo eta karabina bat",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-16",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 8.0,
+      "url": "https://azkoitia.eus/es/agenda/antzerkia-bi-palillo-eta-karabina-bat-txalo-produkzioak/2027-01-16-19-00",
+      "irudiaren_url": "/contenidos/evento/2026123008501499/es_def/images/109.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4d30b566"
+    },
+    {
+      "ekitaldia": "Interestellar 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-16",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/interestellar",
+      "irudiaren_url": "/contenidos/evento/2026123012383902/es_def/images/22.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "796c54b6"
     },
     {
       "ekitaldia": "Josetxu Piperrak, Manifa eta Shock",
@@ -140693,6 +140429,30 @@
       "id": "eb7615c7"
     },
     {
+      "ekitaldia": "Cuentacuentos: Odei Arregi",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-20",
+      "hasiera_ordua": "17:30",
+      "lekua": {
+        "non": "Biblioteca de Aretxabaleta",
+        "herria": "Aretxabaleta",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.036248,
+          -2.504542
+        ]
+      },
+      "prezioa": null,
+      "url": "https://aretxabaletaklik.eus/#/agenda/evento/772",
+      "irudiaren_url": "/contenidos/evento/2026123009185361/es_def/images/ipuinlotsatiak.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "ec2b1582"
+    },
+    {
       "ekitaldia": "KLUBAK 2026-2027 - Club de lectura de la Biblioteca KMK: \"Insomnio gauak",
       "azalpena": "",
       "mota": "hitzaldiak",
@@ -140763,6 +140523,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "e3f89f6b"
+    },
+    {
+      "ekitaldia": "Brief Encounter (Breve encuentro) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-20",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+      "irudiaren_url": "/contenidos/evento/2026123013162625/es_def/images/23.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f64fb5da"
     },
     {
       "ekitaldia": "Cineclub de Bergara: \"MINOTAURO",
@@ -140979,6 +140763,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "5d974b21"
+    },
+    {
+      "ekitaldia": "Brief Encounter (Breve encuentro) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-21",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+      "irudiaren_url": "/contenidos/evento/2026123013341690/es_def/images/23.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d8b3f6aa"
     },
     {
       "ekitaldia": "Spheres eta Orion Child",
@@ -141363,6 +141171,54 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "20aa8305"
+    },
+    {
+      "ekitaldia": "Brief Encounter (Breve encuentro) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-22",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+      "irudiaren_url": "/contenidos/evento/2026121205064194/es_def/images/23.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a3d7e603"
+    },
+    {
+      "ekitaldia": "DokuIrun: \"NAZA",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-22",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/naza-20",
+      "irudiaren_url": "/contenidos/evento/2026123009484673/es_def/images/76.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a6d97d3e"
     },
     {
       "ekitaldia": "Eskailerapekoa",
@@ -142037,6 +141893,54 @@
       "id": "32ca4c57"
     },
     {
+      "ekitaldia": "Katu kapeladuna",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Arkupe Kultur Etxea",
+        "herria": "Aretxabaleta",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.036595,
+          -2.503297
+        ]
+      },
+      "prezioa": 3.0,
+      "url": "https://aretxabaletaklik.eus/#/agenda/evento/942",
+      "irudiaren_url": "/contenidos/evento/2026123009194652/es_def/images/23.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "576c6067"
+    },
+    {
+      "ekitaldia": "Astérix: Nubiako Erreinua",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Casa de Cultura de Oñati",
+        "herria": "Oñati",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.0325410985491,
+          -2.41074800491333
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://onatikultura.sacatuentrada.es/es/detalles/asterix-el-reino-de-nubia-3",
+      "irudiaren_url": "/contenidos/evento/2026123010590823/es_def/images/14.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "00841a6e"
+    },
+    {
       "ekitaldia": "Bidutzi",
       "azalpena": "",
       "mota": "antzerkia",
@@ -142301,6 +142205,30 @@
       "id": "53a80d4f"
     },
     {
+      "ekitaldia": "Brief Encounter (Breve encuentro) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/brief-encounter-breve-encuentro",
+      "irudiaren_url": "/contenidos/evento/2026123013173864/es_def/images/23.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "c994c41e"
+    },
+    {
       "ekitaldia": "Concierto Izaro (23 de enero 2027 - Irun)",
       "azalpena": "",
       "mota": "musika",
@@ -142493,6 +142421,30 @@
       "id": "440d5d60"
     },
     {
+      "ekitaldia": "Interestellar 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/interestellar",
+      "irudiaren_url": "/contenidos/evento/2026123012401046/es_def/images/22.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4c92b4c3"
+    },
+    {
       "ekitaldia": "Esto No Es Rock Radical Vasco",
       "azalpena": "",
       "mota": "musika",
@@ -142659,6 +142611,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "1a034312"
+    },
+    {
+      "ekitaldia": "La Txama",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-23",
+      "hasiera_ordua": "21:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/eu/productos/descripcion/la-txama-dj-set",
+      "irudiaren_url": "/contenidos/evento/2026123009504808/es_def/images/latxama.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "05297ec9"
     },
     {
       "ekitaldia": "Restos eta The Pink Stones",
@@ -143045,6 +143021,54 @@
       "id": "1fca59ec"
     },
     {
+      "ekitaldia": "Charlie supertxakurra",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-24",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 3.0,
+      "url": "https://azkoitia.eus/agenda/kartelera/charlie-supertxakurra/2027-01-24-17-00",
+      "irudiaren_url": "/contenidos/evento/2026123008472082/es_def/images/11.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "de61d33f"
+    },
+    {
+      "ekitaldia": "Gungo eta harpetar jokoak",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-24",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Seminarixoa",
+        "herria": "Bergara",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.117601,
+          -2.413579
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://seminarixoa.eus/es/gertaera/gungo-eta-harpetar-jokoak",
+      "irudiaren_url": "/contenidos/evento/2026123009231222/es_def/images/2.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "49275c72"
+    },
+    {
       "ekitaldia": "Super Charlie",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -143235,6 +143259,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "540570bf"
+    },
+    {
+      "ekitaldia": "Kaka",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-24",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Casa de Cultura de Oñati",
+        "herria": "Oñati",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.0325410985491,
+          -2.41074800491333
+        ]
+      },
+      "prezioa": 10.0,
+      "url": "https://onatikultura.sacatuentrada.es/es/productos/descripcion/kaka-2",
+      "irudiaren_url": "/contenidos/evento/2026123010573118/es_def/images/descarga.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "6d45e265"
     },
     {
       "ekitaldia": "Ciclo Bernaola 2026-2027: Punchclock",
@@ -143597,6 +143645,54 @@
       "id": "62483e9d"
     },
     {
+      "ekitaldia": "Cineclub de Azkoitia: \"MINOTAURO",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-01-26",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 3.0,
+      "url": "https://azkoitia.eus/agenda/kartelera/minotaur-forum/2027-01-26-20-00",
+      "irudiaren_url": "/contenidos/evento/2026123008484004/es_def/images/69.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0540fe70"
+    },
+    {
+      "ekitaldia": "King Kong 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-26",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/king-kong",
+      "irudiaren_url": "/contenidos/evento/2026123013410382/es_def/images/25.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4b89b429"
+    },
+    {
       "ekitaldia": "Paisaia eszenikoen laborategia 2026",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -143907,6 +144003,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "03da68ad"
+    },
+    {
+      "ekitaldia": "King Kong 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-27",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/king-kong",
+      "irudiaren_url": "/contenidos/evento/2026123013391193/es_def/images/25.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "369c47c9"
     },
     {
       "ekitaldia": "Banda Municipal de Música de Vitoria-Gasteiz 2026-2027: \"El Universo Interior",
@@ -144221,6 +144341,30 @@
       "id": "0e1d0f9d"
     },
     {
+      "ekitaldia": "King Kong 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-28",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/king-kong",
+      "irudiaren_url": "/contenidos/evento/2026123013420299/es_def/images/25.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f688b948"
+    },
+    {
       "ekitaldia": "On puskak",
       "azalpena": "",
       "mota": "antzerkia",
@@ -144533,6 +144677,30 @@
       "id": "b72f7b7f"
     },
     {
+      "ekitaldia": "Bidutzi",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-29",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/eu/productos/descripcion/bidutzi",
+      "irudiaren_url": "/contenidos/evento/2026123009531578/es_def/images/48.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "51fc7998"
+    },
+    {
       "ekitaldia": "Le panache",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -144747,6 +144915,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "25b0d394"
+    },
+    {
+      "ekitaldia": "King Kong 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-29",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/king-kong",
+      "irudiaren_url": "/contenidos/evento/2026121205064832/es_def/images/25.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "dfe62017"
     },
     {
       "ekitaldia": "Lucia di Lammermoor",
@@ -145373,6 +145565,30 @@
       "id": "a3ce39b8"
     },
     {
+      "ekitaldia": "Astérix: Nubiako Erreinua",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-30",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Gurea antzokia",
+        "herria": "Villabona",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1865919037657,
+          -2.05337047576904
+        ]
+      },
+      "prezioa": 4.2,
+      "url": "https://gureantzokia.sacatuentrada.es/es/detalles/asterix-el-reino-de-nubia-8",
+      "irudiaren_url": "/contenidos/evento/2026123012263707/es_def/images/14.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f7b6d989"
+    },
+    {
       "ekitaldia": "Metábasis",
       "azalpena": "",
       "mota": "antzerkia",
@@ -145587,6 +145803,54 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "8c209815"
+    },
+    {
+      "ekitaldia": "Ibil Bedi",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-30",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Baztartxo Udal Antzokia",
+        "herria": "Azkoitia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.1777307454169,
+          -2.3150503639772
+        ]
+      },
+      "prezioa": 8.0,
+      "url": "https://azkoitia.eus/agenda/kontzertua-ibil-bedi-disko-berriarekin/2027-01-30-19-00",
+      "irudiaren_url": "/contenidos/evento/2026123009045726/es_def/images/7.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "8dce80d9"
+    },
+    {
+      "ekitaldia": "King Kong 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-01-30",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/king-kong",
+      "irudiaren_url": "/contenidos/evento/2026123013395371/es_def/images/25.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "2d256397"
     },
     {
       "ekitaldia": "Musikagileak 2026: KEA AHOTS TALDEA",
@@ -145949,6 +146213,30 @@
       "id": "69d7ef5a"
     },
     {
+      "ekitaldia": "Amorante eta Lumi",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-30",
+      "hasiera_ordua": "21:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 10.25,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/amorante-lumi",
+      "irudiaren_url": "/contenidos/evento/2026123009581900/es_def/images/12.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "88ee9709"
+    },
+    {
       "ekitaldia": "MUJERES eta Fastasmage (30 de enero - Jimmy Jazz)",
       "azalpena": "",
       "mota": "musika",
@@ -146307,6 +146595,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "3a620c3f"
+    },
+    {
+      "ekitaldia": "Izena duen guztia bada",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-31",
+      "hasiera_ordua": "17:30",
+      "lekua": {
+        "non": "Casa de Cultura de Urduliz",
+        "herria": "Urduliz",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.376412,
+          -2.954013
+        ]
+      },
+      "prezioa": 4.35,
+      "url": "https://urduliz.sacatuentrada.es/eu/productos/descripcion/izena-duen-guztia-bada",
+      "irudiaren_url": "/contenidos/evento/2026123012235663/es_def/images/21.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "5b1c0997"
     },
     {
       "ekitaldia": "Ehuna",
@@ -146885,6 +147197,30 @@
       "id": "db516239"
     },
     {
+      "ekitaldia": "Children of Men (Gizakien seme-alabak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-02",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/children-of-men-gizakien-seme-alabak",
+      "irudiaren_url": "/contenidos/evento/2026123013472217/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "52e0097e"
+    },
+    {
       "ekitaldia": "Ópera y ballet en el cine: \"El ocaso de los dioses",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -146979,6 +147315,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "db8e0230"
+    },
+    {
+      "ekitaldia": "Children of Men (Gizakien seme-alabak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-03",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/children-of-men-gizakien-seme-alabak",
+      "irudiaren_url": "/contenidos/evento/2026123013481150/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f3c1964d"
     },
     {
       "ekitaldia": "Schumann 2026",
@@ -147099,6 +147459,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "b3ec3f56"
+    },
+    {
+      "ekitaldia": "Children of Men (Gizakien seme-alabak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-04",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/children-of-men-gizakien-seme-alabak",
+      "irudiaren_url": "/contenidos/evento/2026123013495181/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f53572e3"
     },
     {
       "ekitaldia": "Bilbao Orkestra Sinfonikoa : \"Biondi eta BOS (BOS)",
@@ -147291,6 +147675,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "a3c684a8"
+    },
+    {
+      "ekitaldia": "Children of Men (Gizakien seme-alabak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-05",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/children-of-men-gizakien-seme-alabak",
+      "irudiaren_url": "/contenidos/evento/2026123013502911/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "5d796536"
     },
     {
       "ekitaldia": "Lamiako 1979\" (estreno)",
@@ -147725,6 +148133,30 @@
       "id": "092c3830"
     },
     {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Coloquio 6",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-06",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012054024/es_def/images/20.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "df51e2bd"
+    },
+    {
       "ekitaldia": "Irakurketa kluba: BTZ Irakur Kluba",
       "azalpena": "",
       "mota": "hitzaldiak",
@@ -147747,6 +148179,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "df77d2e4"
+    },
+    {
+      "ekitaldia": "Astérix: Nubiako Erreinua",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-06",
+      "hasiera_ordua": "16:15",
+      "lekua": {
+        "non": "Torrezabal Kultur Etxea",
+        "herria": "Galdakao",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.231645,
+          -2.844558
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://galdakao.sacatuentrada.es/es/detalles/asterix-el-reino-de-nubia-7",
+      "irudiaren_url": "/contenidos/evento/2026123009264530/es_def/images/94.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "2cc87ca8"
     },
     {
       "ekitaldia": "Go!azen 13.0",
@@ -147891,6 +148347,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "72d81ecf"
+    },
+    {
+      "ekitaldia": "Children of Men (Gizakien seme-alabak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-06",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/children-of-men-gizakien-seme-alabak",
+      "irudiaren_url": "/contenidos/evento/2026123013490475/es_def/images/26.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "12e19931"
     },
     {
       "ekitaldia": "Ballet de Kiev: \"El Corsario",
@@ -148565,6 +149045,30 @@
       "id": "d1bfe781"
     },
     {
+      "ekitaldia": "Eldarnir (Suak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-09",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/eldarnir-suak",
+      "irudiaren_url": "/contenidos/evento/2026123014015047/es_def/images/27.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "7a2c38c4"
+    },
+    {
       "ekitaldia": "SHRED FEST 2027: Obscura, Pestilence, Cryptic Shift, Thus eta DVRK",
       "azalpena": "",
       "mota": "musika",
@@ -148659,6 +149163,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "657e98a2"
+    },
+    {
+      "ekitaldia": "Eldarnir (Suak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-10",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/eldarnir-suak",
+      "irudiaren_url": "/contenidos/evento/2026123014030351/es_def/images/27.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "7cbb9de4"
     },
     {
       "ekitaldia": "Ibilki 2027: Geuretik Sortuak: Imanol Epelde: \"Zerbait sartu zait begian",
@@ -148779,6 +149307,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "50f0874e"
+    },
+    {
+      "ekitaldia": "Eldarnir (Suak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-11",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/eldarnir-suak",
+      "irudiaren_url": "/contenidos/evento/2026123014033983/es_def/images/27.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "98126ae4"
     },
     {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"La esperanza",
@@ -148995,6 +149547,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "775f9b20"
+    },
+    {
+      "ekitaldia": "Eldarnir (Suak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-12",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/eldarnir-suak",
+      "irudiaren_url": "/contenidos/evento/2026123014043693/es_def/images/27.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "895d62a5"
     },
     {
       "ekitaldia": "La Milagrosa",
@@ -149501,6 +150077,30 @@
       "id": "6389f1bc"
     },
     {
+      "ekitaldia": "Kameleoiak gara!: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-13",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/kameleoiak-gara-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza",
+      "irudiaren_url": "/contenidos/evento/2026123005025238/es_def/images/1.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "fbd297bb"
+    },
+    {
       "ekitaldia": "Aulkiak",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -149523,6 +150123,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "d225780d"
+    },
+    {
+      "ekitaldia": "Zorber fest",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-13",
+      "hasiera_ordua": "13:00",
+      "lekua": {
+        "non": "Parque Zubiondo",
+        "herria": "Amorebieta-Etxano",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.21895926879461,
+          -2.734186522187215
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.kulturklik.euskadi.eus/evento/2027/02/13/zorber-fest-2027/webkklik00-detalle/es/",
+      "irudiaren_url": "/contenidos/evento/2026122917562975/es_def/images/image.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "12e36dd9"
     },
     {
       "ekitaldia": "Vermut Sessions: TRUE STRAYS",
@@ -149739,6 +150363,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "53cbdf70"
+    },
+    {
+      "ekitaldia": "Eldarnir (Suak) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-13",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/eldarnir-suak",
+      "irudiaren_url": "/contenidos/evento/2026123014051738/es_def/images/27.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d2551e8b"
     },
     {
       "ekitaldia": "Izaro (13 de febrero - Donostia/San Sebastián)",
@@ -150701,6 +151349,30 @@
       "id": "d1396c2c"
     },
     {
+      "ekitaldia": "His Girl Friday (Laguntzaile pertsonala) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-17",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/his-girl-friday-laguntzaile-pertsonala",
+      "irudiaren_url": "/contenidos/evento/2026123014083616/es_def/images/28.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "f8dbce24"
+    },
+    {
       "ekitaldia": "Ciclo Frédéric Chopin 2026: Sofía Huerta",
       "azalpena": "",
       "mota": "musika",
@@ -150821,6 +151493,30 @@
       "id": "c618ccaf"
     },
     {
+      "ekitaldia": "Arte Makina: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "hitzaldiak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-18",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/arte-makina-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza",
+      "irudiaren_url": "/contenidos/evento/2026123005035581/es_def/images/3.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "63e30f36"
+    },
+    {
       "ekitaldia": "Club de lectura: \"Juana",
       "azalpena": "",
       "mota": "hitzaldiak",
@@ -150867,6 +151563,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "d959aebc"
+    },
+    {
+      "ekitaldia": "His Girl Friday (Laguntzaile pertsonala) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-18",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/his-girl-friday-laguntzaile-pertsonala",
+      "irudiaren_url": "/contenidos/evento/2026123014092330/es_def/images/28.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "aaa8f8c8"
     },
     {
       "ekitaldia": "Bilbao Orkestra Sinfonikoa : \"La Quinta de Shostakovich (BOS)",
@@ -151109,6 +151829,30 @@
       "id": "d7edd527"
     },
     {
+      "ekitaldia": "His Girl Friday (Laguntzaile pertsonala) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-19",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/his-girl-friday-laguntzaile-pertsonala",
+      "irudiaren_url": "/contenidos/evento/2026123014100635/es_def/images/28.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e799590a"
+    },
+    {
       "ekitaldia": "Puro Relajo: \"Castillos en el aire\" (19 de febrero - Donostia/San Sebastián)",
       "azalpena": "",
       "mota": "musika",
@@ -151203,6 +151947,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "134c9aa2"
+    },
+    {
+      "ekitaldia": "Hiru zaldi laukoan",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "",
+      "hasiera_data": "2027-02-19",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 10.25,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/hiru-zaldi-laukoan",
+      "irudiaren_url": "/contenidos/evento/2026123010475583/es_def/images/71.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "01f96c5f"
     },
     {
       "ekitaldia": "Borla eta Barbaridad Bagdad",
@@ -151733,6 +152501,30 @@
       "id": "b163d389"
     },
     {
+      "ekitaldia": "His Girl Friday (Laguntzaile pertsonala) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-20",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/his-girl-friday-laguntzaile-pertsonala",
+      "irudiaren_url": "/contenidos/evento/2026123014104367/es_def/images/28.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "fa2d3e1d"
+    },
+    {
       "ekitaldia": "Ciclo Frédéric Chopin 2026: Concierto Infantil",
       "azalpena": "",
       "mota": "musika",
@@ -151995,6 +152787,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "48c4ce11"
+    },
+    {
+      "ekitaldia": "Merina Gris",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-20",
+      "hasiera_ordua": "21:00",
+      "lekua": {
+        "non": "CBA - Centro de Cultura y Creatividad (Irun)",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.338391,
+          -1.78899
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/merina-gris-dj-set",
+      "irudiaren_url": "/contenidos/evento/2026123010495332/es_def/images/MERINAGRIS.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "91acfc59"
     },
     {
       "ekitaldia": "Bidutzi",
@@ -152693,6 +153509,30 @@
       "id": "347bdf54"
     },
     {
+      "ekitaldia": "Good Will Hunting (El indomable Will Hunting) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-24",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/good-will-hunting-el-indomable-will-hunting",
+      "irudiaren_url": "/contenidos/evento/2026123014152911/es_def/images/29.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e11845ba"
+    },
+    {
       "ekitaldia": "I'm bath (Historias de un baño de estación)",
       "azalpena": "",
       "mota": "antzerkia",
@@ -152955,6 +153795,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "c39fe32b"
+    },
+    {
+      "ekitaldia": "Good Will Hunting (El indomable Will Hunting) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-25",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/good-will-hunting-el-indomable-will-hunting",
+      "irudiaren_url": "/contenidos/evento/2026123014172263/es_def/images/29.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "1870ed8b"
     },
     {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"Fuertes y audaces",
@@ -153221,6 +154085,30 @@
       "id": "324fa8fc"
     },
     {
+      "ekitaldia": "Good Will Hunting (El indomable Will Hunting) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-26",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/good-will-hunting-el-indomable-will-hunting",
+      "irudiaren_url": "/contenidos/evento/2026123014180594/es_def/images/29.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "3da88e9a"
+    },
+    {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"Fuertes y audaces",
       "azalpena": "",
       "mota": "musika",
@@ -153389,6 +154277,30 @@
       "id": "ad87293c"
     },
     {
+      "ekitaldia": "Herentzia",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-26",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Sala Modelo",
+        "herria": "Zarautz",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2857344250856,
+          -2.17615127563476
+        ]
+      },
+      "prezioa": 10.5,
+      "url": "https://www.zarautz.eus/documents/2952655/43752465/2027+URTARRILA+EKAINA+kultura+agenda.pdf/f97c6117-2abf-02f7-9409-b682a3d1b7a3?t=1797428104291",
+      "irudiaren_url": "/contenidos/evento/2026123011153107/es_def/images/8.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "636c9f5a"
+    },
+    {
       "ekitaldia": "Maïru eta Ibil Bedi",
       "azalpena": "",
       "mota": "musika",
@@ -153483,6 +154395,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "f8d70c24"
+    },
+    {
+      "ekitaldia": "The Buzz Lovers",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-26",
+      "hasiera_ordua": "21:00",
+      "lekua": {
+        "non": "Azkena",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.263603,
+          -2.929774
+        ]
+      },
+      "prezioa": 18.0,
+      "url": "https://azkena.eus/26-de-febrero-the-buzz-lovers",
+      "irudiaren_url": "/contenidos/evento/2026123014525903/es_def/images/35.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "44d35f22"
     },
     {
       "ekitaldia": "Latzen (26 y 27 de febrero - Helldorado)",
@@ -153627,6 +154563,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "56b983d8"
+    },
+    {
+      "ekitaldia": "Momonsters: Gabonetako filma",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-02-27",
+      "hasiera_ordua": "16:00",
+      "lekua": {
+        "non": "Torrezabal Kultur Etxea",
+        "herria": "Galdakao",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.231645,
+          -2.844558
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://galdakao.sacatuentrada.es/es/detalles/momonsters-la-pelicula-de-navidad-7",
+      "irudiaren_url": "/contenidos/evento/2026123009281144/es_def/images/99.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "24a2ac3c"
     },
     {
       "ekitaldia": "CANDLELIGHT Vitoria-Gasteiz: \"Queen vs. ABBA",
@@ -154011,6 +154971,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "6b9e8ee7"
+    },
+    {
+      "ekitaldia": "Good Will Hunting (El indomable Will Hunting) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-02-27",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/good-will-hunting-el-indomable-will-hunting",
+      "irudiaren_url": "/contenidos/evento/2026123014164414/es_def/images/29.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "06a6f49c"
     },
     {
       "ekitaldia": "Niños Cantores de Viena",
@@ -154805,6 +155789,30 @@
       "id": "acbedaf1"
     },
     {
+      "ekitaldia": "His Girl Friday (Laguntzaile pertsonala) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-02",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/his-girl-friday-laguntzaile-pertsonala",
+      "irudiaren_url": "/contenidos/evento/2026123014112898/es_def/images/28.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "82f5675c"
+    },
+    {
       "ekitaldia": "Nosferatu 2027: \"Satin rouge",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -154827,6 +155835,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "a5d08d9c"
+    },
+    {
+      "ekitaldia": "Lo imposible 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-03",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014214388/es_def/images/30.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "c722f9e9"
     },
     {
       "ekitaldia": "Arturo Ui eta bere gorakada jasanezina\" (estreno)",
@@ -154925,6 +155957,54 @@
       "id": "e3f4f28f"
     },
     {
+      "ekitaldia": "Arte Makina: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "hitzaldiak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-03-04",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/arte-makina-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza#c429215",
+      "irudiaren_url": "/contenidos/evento/2026123005040235/es_def/images/3.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "dda1db1d"
+    },
+    {
+      "ekitaldia": "Lo imposible 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-04",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014244171/es_def/images/30.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "3748fae1"
+    },
+    {
       "ekitaldia": "Umore 2027: \"Euskomedians: Ane Lindane, Odei Fernández",
       "azalpena": "",
       "mota": "antzerkia",
@@ -155019,6 +156099,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "ffd4db3c"
+    },
+    {
+      "ekitaldia": "Lo imposible 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-05",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014261700/es_def/images/30.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "6cb7086b"
     },
     {
       "ekitaldia": "Gure Ahotsak 2027: Zeatikez (5 de marzo - Donostia/San Sebastián)",
@@ -155213,6 +156317,30 @@
       "id": "2782ee5e"
     },
     {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Piko Mahiru",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-06",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012070520/es_def/images/Musika4.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "2f1aa8e6"
+    },
+    {
       "ekitaldia": "Loraldia 2027: \"Gernika",
       "azalpena": "",
       "mota": "dantza",
@@ -155283,6 +156411,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "0681513c"
+    },
+    {
+      "ekitaldia": "Lo imposible 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-06",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014251825/es_def/images/30.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a523873a"
     },
     {
       "ekitaldia": "Olatz Salvador: \"Zainak eman",
@@ -155933,6 +157085,30 @@
       "id": "17277329"
     },
     {
+      "ekitaldia": "Lo imposible 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-03-09",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014265647/es_def/images/30.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "fb87e471"
+    },
+    {
       "ekitaldia": "Tximilikuarteka haur Irakurketa Taldea: \"URTEBETE ITSASARGIAN",
       "azalpena": "",
       "mota": "hitzaldiak",
@@ -156027,6 +157203,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "609abefe"
+    },
+    {
+      "ekitaldia": "Le Scaphandre et le papillon (La escafandra y la mariposa) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "franc",
+      "hasiera_data": "2027-03-10",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014302438/es_def/images/31.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "15b0db79"
     },
     {
       "ekitaldia": "Ciclo Frédéric Chopin 2026: Alfonso Gómez",
@@ -156147,6 +157347,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "ceeda36b"
+    },
+    {
+      "ekitaldia": "Le Scaphandre et le papillon (La escafandra y la mariposa) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "franc",
+      "hasiera_data": "2027-03-11",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014310445/es_def/images/31.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d2962504"
     },
     {
       "ekitaldia": "Bilbao Orkestra Sinfonikoa : \"Stabat Mater (BOS)",
@@ -156389,6 +157613,30 @@
       "id": "1d5d3b6d"
     },
     {
+      "ekitaldia": "Le Scaphandre et le papillon (La escafandra y la mariposa) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "franc",
+      "hasiera_data": "2027-03-12",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014314597/es_def/images/31.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "31f6bd85"
+    },
+    {
       "ekitaldia": "Euskadiko Orkestra 2026/27: \"AMERIKA",
       "azalpena": "",
       "mota": "musika",
@@ -156509,6 +157757,54 @@
       "id": "2105838e"
     },
     {
+      "ekitaldia": "Inguma",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-12",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Amaia KZ",
+        "herria": "Irun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3388503616367,
+          -1.79662942886352
+        ]
+      },
+      "prezioa": 5.65,
+      "url": "https://amaiakz.sacatuentrada.es/es/productos/descripcion/pauso-k-inguma",
+      "irudiaren_url": "/contenidos/evento/2026123010512183/es_def/images/ig.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "85255c9b"
+    },
+    {
+      "ekitaldia": "On Puskak",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-03-12",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Sala Modelo",
+        "herria": "Zarautz",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2857344250856,
+          -2.17615127563476
+        ]
+      },
+      "prezioa": 10.5,
+      "url": "https://www.zarautz.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFESched=null",
+      "irudiaren_url": "/contenidos/evento/2026123011062573/es_def/images/5.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e02be79e"
+    },
+    {
       "ekitaldia": "Toundra eta Mycrocemento",
       "azalpena": "",
       "mota": "musika",
@@ -156627,6 +157923,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "18533bcd"
+    },
+    {
+      "ekitaldia": "Kameleoiak gara!: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-03-13",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/kameleoiak-gara-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza#c429204",
+      "irudiaren_url": "/contenidos/evento/2026123005025909/es_def/images/1.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "8f7c285e"
     },
     {
       "ekitaldia": "Actividad familiar: Los habitantes secretos del humedal",
@@ -156867,6 +158187,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "6c4c2dcd"
+    },
+    {
+      "ekitaldia": "Le Scaphandre et le papillon (La escafandra y la mariposa) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "franc",
+      "hasiera_data": "2027-03-13",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014322557/es_def/images/31.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "af4df0a6"
     },
     {
       "ekitaldia": "Euskadiko Orkestra 2026/27: \"AMERIKA",
@@ -157805,6 +159149,30 @@
       "id": "74bcfc6f"
     },
     {
+      "ekitaldia": "Le Scaphandre et le papillon (La escafandra y la mariposa) 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "franc",
+      "hasiera_data": "2027-03-16",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "CINÉMA LE SÉLECT",
+        "herria": "Saint-Jean-de-Luz",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3878675,
+          -1.660283
+        ]
+      },
+      "prezioa": null,
+      "url": "https://filmoteka.eus/es/programacion/lo-imposible",
+      "irudiaren_url": "/contenidos/evento/2026123014331106/es_def/images/31.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "91825ad1"
+    },
+    {
       "ekitaldia": "dFERIA 2027: \"Sonus Fossio\", \"Kea\", \"El Niño de las Habicas\" eta \"Gárgola",
       "azalpena": "",
       "mota": "dantza",
@@ -157947,6 +159315,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "e99cb8ac"
+    },
+    {
+      "ekitaldia": "Akira 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-17",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Artium museoa",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.8495,
+          -2.66735
+        ]
+      },
+      "prezioa": 3.5,
+      "url": "https://filmoteka.eus/es/programacion/akira",
+      "irudiaren_url": "/contenidos/evento/2026123014360003/es_def/images/32.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "375e0214"
     },
     {
       "ekitaldia": "Elkarrekin berriz",
@@ -158261,6 +159653,30 @@
       "id": "c135d14d"
     },
     {
+      "ekitaldia": "Akira 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-18",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Golem Baiona",
+        "herria": "Pamplona/Iruña",
+        "herrialdea": "Navarra",
+        "koordenatuak": [
+          42.8136939929315,
+          -1.66009426116943
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/akira",
+      "irudiaren_url": "/contenidos/evento/2026123014370119/es_def/images/32.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0bdb9323"
+    },
+    {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"Fuerzas poderosas",
       "azalpena": "",
       "mota": "musika",
@@ -158355,6 +159771,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "fc8aa056"
+    },
+    {
+      "ekitaldia": "Akira 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-19",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": 4.5,
+      "url": "https://filmoteka.eus/es/programacion/akira",
+      "irudiaren_url": "/contenidos/evento/2026123014375660/es_def/images/32.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e0654d14"
     },
     {
       "ekitaldia": "Bi palillo eta karabina bat",
@@ -158643,6 +160083,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "d09d4b77"
+    },
+    {
+      "ekitaldia": "Akira 2027",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "",
+      "hasiera_data": "2027-03-20",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Bilbao",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.2638937838451,
+          -2.94611120363697
+        ]
+      },
+      "prezioa": 4.0,
+      "url": "https://filmoteka.eus/es/programacion/akira",
+      "irudiaren_url": "/contenidos/evento/2026123014385018/es_def/images/32.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "950d9b2a"
     },
     {
       "ekitaldia": "LINKOLN PARK eta Kristóf7s",
@@ -159389,6 +160853,30 @@
       "id": "e8017cb8"
     },
     {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Bihari Dúo",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-04-03",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012104082/es_def/images/Musika4.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "2242110f"
+    },
+    {
       "ekitaldia": "Masters Of Rock Xl ? Festival De Tributos",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -159963,6 +161451,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "416ac062"
+    },
+    {
+      "ekitaldia": "Kameleoiak gara!: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-04-10",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/kameleoiak-gara-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza#c429205",
+      "irudiaren_url": "/contenidos/evento/2026123005030821/es_def/images/1.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "58390696"
     },
     {
       "ekitaldia": "La hora del cuento",
@@ -161789,6 +163301,30 @@
       "id": "1929f93a"
     },
     {
+      "ekitaldia": "Azala",
+      "azalpena": "",
+      "mota": "dantza",
+      "hizkuntza": "",
+      "hasiera_data": "2027-04-23",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Sala Modelo",
+        "herria": "Zarautz",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2857344250856,
+          -2.17615127563476
+        ]
+      },
+      "prezioa": 9.0,
+      "url": "https://www.zarautz.eus/documents/2952655/43752465/2027+URTARRILA+EKAINA+kultura+agenda.pdf/f97c6117-2abf-02f7-9409-b682a3d1b7a3?t=1797428104291",
+      "irudiaren_url": "/contenidos/evento/2026123011195093/es_def/images/83.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "16167f56"
+    },
+    {
       "ekitaldia": "On puskak",
       "azalpena": "",
       "mota": "antzerkia",
@@ -163469,6 +165005,30 @@
       "id": "a3dea593"
     },
     {
+      "ekitaldia": "Arte Makina: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "hitzaldiak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-05-13",
+      "hasiera_ordua": "18:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/arte-makina-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza#c429217",
+      "irudiaren_url": "/contenidos/evento/2026123005040898/es_def/images/3.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "1cb4e8ca"
+    },
+    {
       "ekitaldia": "Orquesta Sinfónica de Navarra 2026/27: \"Fuentes de vida",
       "azalpena": "",
       "mota": "musika",
@@ -164045,6 +165605,30 @@
       "id": "266e1696"
     },
     {
+      "ekitaldia": "Mikel Bermejo: \"Eureka",
+      "azalpena": "",
+      "mota": "antzerkia",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-05-21",
+      "hasiera_ordua": "20:00",
+      "lekua": {
+        "non": "Sala Modelo",
+        "herria": "Zarautz",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2857344250856,
+          -2.17615127563476
+        ]
+      },
+      "prezioa": 9.0,
+      "url": "https://www.zarautz.eus/documents/2952655/43752465/2027+URTARRILA+EKAINA+kultura+agenda.pdf/f97c6117-2abf-02f7-9409-b682a3d1b7a3?t=1797428104291",
+      "irudiaren_url": "/contenidos/evento/2026123011095395/es_def/images/42.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "a914cd4f"
+    },
+    {
       "ekitaldia": "ABAO Bilbao Opera: \"Manon Lescaut",
       "azalpena": "",
       "mota": "antzerkia",
@@ -164571,6 +166155,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "aa8ad7c5"
+    },
+    {
+      "ekitaldia": "Kameleoiak gara!: \"Moki Cherry. Eguneroko biziraupenaren jainkoei eskaintza",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-05-29",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Tabakalera",
+        "herria": "Donostia",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.316777,
+          -1.975626
+        ]
+      },
+      "prezioa": null,
+      "url": "https://www.tabakalera.eus/es/kameleoiak-gara-moki-cherry-eguneroko-biziraupenaren-jainkoei-eskaintza#c429206",
+      "irudiaren_url": "/contenidos/evento/2026123005031567/es_def/images/1.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "773a08bc"
     },
     {
       "ekitaldia": "Belako (29 y 30 de mayo - Donostia/San Sebastián)",
@@ -165989,6 +167597,30 @@
       "id": "73688a42"
     },
     {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Asier Oroz",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-10-02",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012152780/es_def/images/pianoa.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "43283f39"
+    },
+    {
       "ekitaldia": "Primal Fear (15 de octubre - Pamplona)",
       "azalpena": "",
       "mota": "musika",
@@ -166059,6 +167691,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "4e3243bc"
+    },
+    {
+      "ekitaldia": "Kotta",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "inglé",
+      "hasiera_data": "2027-10-16",
+      "hasiera_ordua": "20:30",
+      "lekua": {
+        "non": "Azkena",
+        "herria": "Bilbo",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.263603,
+          -2.929774
+        ]
+      },
+      "prezioa": null,
+      "url": "https://azkena.eus/16-de-octubre-kotta",
+      "irudiaren_url": "/contenidos/evento/2026111014580099/es_def/images/35.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "4e10c2c4"
     },
     {
       "ekitaldia": "Tony Ann (17 de octubre - Bilbao)",
@@ -166227,6 +167883,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "b05515e3"
+    },
+    {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Naiara de la Puente eta Margarita Rodríguez",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-11-06",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012171261/es_def/images/Musika4.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "e9a362ba"
     },
     {
       "ekitaldia": "Skabidean: \"Betidanik betirako\" (6 de noviembre - Bilbao)",
@@ -166491,6 +168171,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "98d5130e"
+    },
+    {
+      "ekitaldia": "Sábados Musicales 2027, en Álava: Aralar Quartet",
+      "azalpena": "",
+      "mota": "musika",
+      "hizkuntza": "",
+      "hasiera_data": "2027-12-11",
+      "hasiera_ordua": "12:30",
+      "lekua": {
+        "non": "Museo de Bellas Artes de Álava",
+        "herria": "Gasteiz",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          42.841611,
+          -2.67938
+        ]
+      },
+      "prezioa": null,
+      "url": "https://prentsa.araba.eus/es/-/los-sabados-musicales-cierran-2026-con-lleno-total-en-todos-sus-conciertos-y-presentan-una-nueva-programacion-para-2027",
+      "irudiaren_url": "/contenidos/evento/2026123012180310/es_def/images/Musika4.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "7f5dba1f"
     },
     {
       "ekitaldia": "La Perra Blanco",
