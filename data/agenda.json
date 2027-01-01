@@ -1,1908 +1,12 @@
 {
   "meta": {
-    "noiz_eguneratua": "2026-12-31T13:48:15.226210+00:00",
-    "ekitaldi_kopurua": 7013,
+    "noiz_eguneratua": "2027-01-01T14:21:15.771432+00:00",
+    "ekitaldi_kopurua": 6942,
     "iturriak": [
       "kulturklik.eus"
     ]
   },
   "ekitaldiak": [
-    {
-      "ekitaldia": "Adin-Adin egitasmoa: Bertso saioa: Ekhiñe Zapiain, Julen Zelaieta",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "10:30",
-      "lekua": {
-        "non": "Adinekoen egoitza",
-        "herria": "Bera",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          43.2818,
-          -1.68632
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-10-02-bera-plaza-librea",
-      "irudiaren_url": "/contenidos/evento/2026093005031840/es_def/images/ekhinezapiain.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2657ef18"
-    },
-    {
-      "ekitaldia": "Ikuspegiak: Olatz Larunbe",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "13:00",
-      "lekua": {
-        "non": "Dantzagunea",
-        "herria": "Errenteria",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.314763,
-          -1.900143
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kultura.errenteria.eus/agenda/ekitaldia/ikuspegiak-erakustaldia-olatz-larunbe-6ze5f",
-      "irudiaren_url": "/contenidos/evento/2026093008203810/es_def/images/mb8ks1002ikuspegiakerakustaldia6aaa7181dc7a5.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "81098809"
-    },
-    {
-      "ekitaldia": "Curso de formación para la enseñanza de euskera y cultura vasca en universidades extranjeras (2026)",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "16:00",
-      "lekua": {
-        "non": "Edificio Elbira Zipitria",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": 400.0,
-      "url": "https://www.etxepare.eus/eu/atzerriko-unibertsitateetan-euskara-eta-euskal-kultura-irakasteko-prestakuntza-ikastaroa-2026",
-      "irudiaren_url": "/contenidos/evento/2026072212092467/es_def/images/ikastaroaeuskaraeuskalkultura.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "f0347e99"
-    },
-    {
-      "ekitaldia": "Antzeztaun 2026: \"Aurkitu gabeko altxorra",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "16:30",
-      "lekua": {
-        "non": "Eskola ataria",
-        "herria": "Ataun",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.00714,
-          -2.173115
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/Dd8g-rMjDSv",
-      "irudiaren_url": "/contenidos/evento/2026100112443422/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "0d20a218"
-    },
-    {
-      "ekitaldia": "Balea Kantariaren kondaira",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "16:45",
-      "lekua": {
-        "non": "Cines Antiguo Berri",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": 7.1,
-      "url": "https://sadecines.com/es/antiguo-berri/balea-kantariaren-kondaira/ids6611",
-      "irudiaren_url": "/contenidos/evento/2026100109482894/es_def/images/1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "cfb29493"
-    },
-    {
-      "ekitaldia": "Balea kantariaren kondaira",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "17:00",
-      "lekua": {
-        "non": "Cines Florida",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8439401219717,
-          -2.67109394073486
-        ]
-      },
-      "prezioa": 4.0,
-      "url": "https://www.cinesflorida.com/peliculas/pelicula?id=2999",
-      "irudiaren_url": "/contenidos/evento/2026100111333889/es_def/images/1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c2a503d8"
-    },
-    {
-      "ekitaldia": "Balea Kantariaren kondaira",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "17:15",
-      "lekua": {
-        "non": "Golem Alhóndiga",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2596434777869,
-          -2.93691158294677
-        ]
-      },
-      "prezioa": 6.1,
-      "url": "https://www.golem.es/golem/pelicula/Balea-Kantariaren-Kondaira",
-      "irudiaren_url": "/contenidos/evento/2026100109315239/es_def/images/1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "5677f20b"
-    },
-    {
-      "ekitaldia": "Presentación de libro: \"Ezpulaperen filosomia",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "17:30",
-      "lekua": {
-        "non": "Turismo Bulegoa",
-        "herria": "Tardets-Sorholus",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.1175879949,
-          -0.864400863647
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/ezpulaperen-filosomia-liburuaren-aurkezpena",
-      "irudiaren_url": "/contenidos/evento/2026093005000979/es_def/images/Liburuak.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ec137be1"
-    },
-    {
-      "ekitaldia": "TAUPAKA Musikala\" (14º musical de Jaso Ikastola )",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Auditorio Baluarte",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.8148587900543,
-          -1.64674758911132
-        ]
-      },
-      "prezioa": 15.0,
-      "url": "https://www.baluarte.com/es/agenda/evento/taupaka-musikala-jaso-ikastola-2-octubre-2026",
-      "irudiaren_url": "/contenidos/evento/2026062311423773/es_def/images/tau.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2f457ef0"
-    },
-    {
-      "ekitaldia": "Porrotx, Marimotots, Pupu eta Lore: \"Zerua lapurtu dute",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Polideportivo",
-        "herria": "Aretxabaleta",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.036248,
-          -2.504542
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.katxiporreta.eus/eu/agenda/aretxabaleta-gipuzkoa-1800-4",
-      "irudiaren_url": "/contenidos/evento/2026062913414351/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "58fdf625"
-    },
-    {
-      "ekitaldia": "Mother",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Centro Cultural Aiete",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.305863,
-          -1.991954
-        ]
-      },
-      "prezioa": null,
-      "url": "https://donostiakultura.eus/es/agenda/mother-octubre",
-      "irudiaren_url": "/contenidos/evento/2026081405024976/es_def/images/32324.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "7bf333a1"
-    },
-    {
-      "ekitaldia": "Passion for Knowledge 2026: Sesiones Públicas del Festival",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Viktoria Eugenia antzokia",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.322737378611755,
-          -1.9807223419556481
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.victoriaeugenia.eus/es/agenda-entradas/3-sesiones-publicas-del-festival-passion-for-knowledge?ide=43328",
-      "irudiaren_url": "/contenidos/evento/2026091505035012/es_def/images/38.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ffe2017b"
-    },
-    {
-      "ekitaldia": "Bazen Behin 2026: Iraitz Lizarraga \"Ipuinak saltsan eta ametsak dantzan",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Biblioteca de Barakaldo (Lutxana)",
-        "herria": "Barakaldo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2903889988759,
-          -2.97817468643188
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.barakaldo.eus/portal/es/web/cultura/cultura?p_p_id=listadocontenidos_INSTANCE_8I4s&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=5&_list=null",
-      "irudiaren_url": "/contenidos/evento/2026091608452770/es_def/images/images9.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3185820a"
-    },
-    {
-      "ekitaldia": "Bazen Behin 2026: Amaia Puin \"Zup-zup, zopa ipuinak",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Biblioteca de Barakaldo (Retuerto)",
-        "herria": "Barakaldo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.2836725537401,
-          -2.99531936645507
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.barakaldo.eus/portal/es/web/cultura/cultura?p_p_id=listadocontenidos_INSTANCE_8I4s&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&p_p_col_id=column-2&p_p_col_pos=1&p_p_col_count=5&_list=null",
-      "irudiaren_url": "/contenidos/evento/2026091608470266/es_def/images/83493211.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "899707a9"
-    },
-    {
-      "ekitaldia": "Fiestas de Zorrotza 2026 en Bilbao: \"Ametsen Mundua",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Zorrotza",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.256963,
-          -2.923441
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DdZjxR5Ikay?stkn=MW44NG5nM3BvZ3M0NQ==",
-      "irudiaren_url": "/contenidos/evento/2026091807225372/es_def/images/71.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "31829981"
-    },
-    {
-      "ekitaldia": "Presentación de libro \"Lora Bat. Nora Aurrekoetxea Etxebarria",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Txillida Leku",
-        "herria": "Hernani",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2783925948982,
-          -1.99770927429199
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.museochillidaleku.com/agenda/agenda/pr",
-      "irudiaren_url": "/contenidos/evento/2026091808423342/es_def/images/lb.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c1fabc9e"
-    },
-    {
-      "ekitaldia": "Txisteratik 2026: Gertuko Magia Gala: ASIER SAIZAR, BEÑAT ZUBIZARRETA, LUIS OLMEDO eta OIER JURADO",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:00",
-      "lekua": {
-        "non": "Dinamoa Sormen Gunea",
-        "herria": "Azpeitia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.185875,
-          -2.263739
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.kulturaz.eus/agenda/txisteratik-gertuko-magia-gala",
-      "irudiaren_url": "/contenidos/evento/2026092313582106/es_def/images/f69179b1efc84081945d224e5d574d2b.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ca087ea4"
-    },
-    {
-      "ekitaldia": "Adarretatik 2026: NHIL, EL INQUILINO COMUNISTA eta GAILU",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Musika Plaza y malecón",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.280364,
-          -2.171588
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/adarretatik",
-      "irudiaren_url": "/contenidos/evento/2026091609545051/es_def/images/GAILU.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3e84e15e"
-    },
-    {
-      "ekitaldia": "Adarretatik 2026: NHIL",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Musika Plaza",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.280364,
-          -2.171588
-        ]
-      },
-      "prezioa": null,
-      "url": "https://adarretatikzarautz.wordpress.com/",
-      "irudiaren_url": "/contenidos/evento/2026092107320334/es_def/images/1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3e1c3fcb"
-    },
-    {
-      "ekitaldia": "Nhil",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Otros - Otros",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.28607078015124,
-          -2.1763267031133307
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kutxafundazioa.eus/es/agenda/concierto-nhil-ktg2026",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "cc54940e"
-    },
-    {
-      "ekitaldia": "Errenteriako Udal Txistulari Banda eta lagunak eta Bea larrañaga (clown)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "18:30",
-      "lekua": {
-        "non": "Centro Cultural Niessen",
-        "herria": "Errenteria",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.314345,
-          -1.901333
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kultura.errenteria.eus/agenda/ekitaldia/umeentzako-umorezko-kontzertu-antzeztua-cyol12",
-      "irudiaren_url": "/contenidos/evento/2026093008272191/es_def/images/pr4knagendarakotxantiloia16a9ab7800305e1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "499c5d51"
-    },
-    {
-      "ekitaldia": "Off Lokal, segundo asalto 2026",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Centro Cívico Aldabe",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.852838,
-          -2.6737
-        ]
-      },
-      "prezioa": 15.0,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u62c4ee2b_19f5f50c649__3a9c",
-      "irudiaren_url": "/contenidos/evento/2026072905092036/es_def/images/91.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6c25ed14"
-    },
-    {
-      "ekitaldia": "MAKILhotsak",
-      "azalpena": "",
-      "mota": "dantza",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Erauskin Plaza",
-        "herria": "Beasain",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.047076,
-          -2.204605
-        ]
-      },
-      "prezioa": null,
-      "url": "https://hikateatroa.eus/agenda-2",
-      "irudiaren_url": "/contenidos/evento/2026062909014448/es_def/images/4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "5fde9654"
-    },
-    {
-      "ekitaldia": "Donostia Zinemaldia en Azkuna Zentroa 2026: \"MUYOU NO HITO",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Azkuna zentroa",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.259799744293,
-          -2.93714761734008
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://www.azkunazentroa.eus/es/actividad/zinemaldia-2026-maha-harada-muyou-no-hito",
-      "irudiaren_url": "/contenidos/evento/2026090212462971/es_def/images/44.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "d72a288d"
-    },
-    {
-      "ekitaldia": "Bestelako saio berezia: Aissa Intxausti, Iratxe Retolaza",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Azkue aretoa",
-        "herria": "Lekeitio",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.365509,
-          -2.503344
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-10-02-lekeitio-berezia",
-      "irudiaren_url": "/contenidos/evento/2026090305031374/es_def/images/AissaIntxausti.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "b89ec61a"
-    },
-    {
-      "ekitaldia": "Hitz Andana 2026: \"REC",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Biteri kultur etxea",
-        "herria": "Hernani",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2666047615698,
-          -1.97620868682861
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kultura.hernani.eus/eu/agenda?p_p_id=net_serikat_liferay_portlet_schedule_web_IZFESchedulePortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_net_serikat_liferay_portlet_schedule_web_IZFES=null",
-      "irudiaren_url": "/contenidos/evento/2026090814432219/es_def/images/18.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "800f07d0"
-    },
-    {
-      "ekitaldia": "Arte Hartze Zikloa 2026: Fusible",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Aiaraldea Ekintzen Faktoria",
-        "herria": "Laudio/Llodio",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          43.13461,
-          -2.96815
-        ]
-      },
-      "prezioa": 8.0,
-      "url": "https://www.faktoria.eus/event/fusible-kontzertua-ahz-2026-10-02-661/register",
-      "irudiaren_url": "/contenidos/evento/2026091010070604/es_def/images/kulturklikagenda.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "23d56ba8"
-    },
-    {
-      "ekitaldia": "Andrzej Olejniczak Bask Quartet & Bea Azurmendi",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Casa de Cultura de Urduliz",
-        "herria": "Urduliz",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.376412,
-          -2.954013
-        ]
-      },
-      "prezioa": 15.46,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/02/andrzej-olejniczak-bask-quartet-bea-azurmendi/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026091108171050/es_def/images/2026091108171050CONCIERTOANDRZEJOLEJ17891074306636139768.png",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "903cea11"
-    },
-    {
-      "ekitaldia": "Iñaki Salvador eta Miren Gabirondo",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Teatro Coliseo",
-        "herria": "Eibar",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.1859895526333,
-          -2.46851205825805
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://eibarkultura.eus/es/eventos/inaki-salvador-miren-gabirondo",
-      "irudiaren_url": "/contenidos/evento/2026091610065884/es_def/images/22.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "4b1f118b"
-    },
-    {
-      "ekitaldia": "La montaña",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Casa de Cultura del Valle de Aranguren",
-        "herria": "Aranguren",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.80051,
-          -1.619408
-        ]
-      },
-      "prezioa": 7.0,
-      "url": "https://redteatrosnavarra.com/es/agenda/mendia-9632",
-      "irudiaren_url": "/contenidos/evento/2026092210111852/es_def/images/20.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "64def8d9"
-    },
-    {
-      "ekitaldia": "Voces de Ucrania",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Casa de Cultura Ignacio Aldecoa",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8435625300317,
-          -2.67482757568359
-        ]
-      },
-      "prezioa": null,
-      "url": "https://kulturaetxea.araba.eus/es/-/voces-de-ucrania.-recital-multilingue",
-      "irudiaren_url": "/contenidos/evento/2026092513480551/es_def/images/sddsds.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "284a601d"
-    },
-    {
-      "ekitaldia": "Badiako ikastola txiki kementsu haiek",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Juanba Berasategi Aretoa",
-        "herria": "Pasaia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.324585,
-          -1.916827
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.pasaia.eus/eu/web/pasaia/-/ikastola-txikiak",
-      "irudiaren_url": "/contenidos/evento/2026092810275750/es_def/images/23.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "cd081df0"
-    },
-    {
-      "ekitaldia": "Pulcinella txio-txinela 2026",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Seminarixoa",
-        "herria": "Bergara",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.117601,
-          -2.413579
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.bergara.eus/es/node/22189",
-      "irudiaren_url": "/contenidos/evento/2026092810404344/es_def/images/35.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "07013e2b"
-    },
-    {
-      "ekitaldia": "Biyak bat abesbatza",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Casa de Cultura Manuel Lekuona",
-        "herria": "Lasarte-Oria",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2704561736065,
-          -2.0229434967041
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.lasarte/-oria.eus/es/-/adinekoen-omenaldia-biyak-bat-abesbatza",
-      "irudiaren_url": "/contenidos/evento/2026092915120210/es_def/images/Coro.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "4e2a9b8d"
-    },
-    {
-      "ekitaldia": "Hauspoa & Tunela\" (concierto y documental)",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:00",
-      "lekua": {
-        "non": "Goñi Portal (Casa de Cultura de Plentzia)",
-        "herria": "Plentzia",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.405132,
-          -2.946936
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/02/hauspoa-tunela-concierto-y-documental-/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026093014581859/es_def/images/32432.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3ea0fae3"
-    },
-    {
-      "ekitaldia": "Andoni Aizpuru Quartet",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Jazzon aretoa",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.25387,
-          -2.92286
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://jazzonaretoa.com/evento/andoni-aizpuru-quartet-7",
-      "irudiaren_url": "/contenidos/evento/2026090314030780/es_def/images/20.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ba6e27f6"
-    },
-    {
-      "ekitaldia": "Jon Plazaola: \"AA Aita",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Bastero kulturgunea",
-        "herria": "Andoain",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.2177495979398,
-          -2.02161312103271
-        ]
-      },
-      "prezioa": 4.0,
-      "url": "https://www.bastero.eus/es/agenda/aa-aita-jon-plazaola",
-      "irudiaren_url": "/contenidos/evento/2026090914322912/es_def/images/15.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "28647072"
-    },
-    {
-      "ekitaldia": "La Música del Silencio: Concierto Banda Municipal & Coral Manuel Iradier",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Catedral de Santa María",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.85083273588861,
-          -2.672228157443891
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_c59cf4f_1a0845ec955__3de1",
-      "irudiaren_url": "/contenidos/evento/2026091005014692/es_def/images/28.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "7bc535bf"
-    },
-    {
-      "ekitaldia": "Encuentros de Pamplona 2026: Capella de Ministrers",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Auditorio Baluarte",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.8148587900543,
-          -1.64674758911132
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.losencuentrosdepamplona.com/eventos/concierto-capella-de-ministrers",
-      "irudiaren_url": "/contenidos/evento/2026091413120259/es_def/images/ep1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "fded4c8b"
-    },
-    {
-      "ekitaldia": "Orquesta Sinfónica de Navarra",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Civivox Pompelo",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.817643,
-          -1.648541
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.pamplonaescultura.es/eventos/concierto-orquesta-sinfonica-de-navarra",
-      "irudiaren_url": "/contenidos/evento/2026092508474646/es_def/images/osn.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "44e4698b"
-    },
-    {
-      "ekitaldia": "Ez Dok Bape",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Amaraun Arte Fabrika",
-        "herria": "Abadiño",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.170352,
-          -2.607099
-        ]
-      },
-      "prezioa": 6.0,
-      "url": "https://musikazuzenean.eus/ekitaldia/ez-dok-bape-3",
-      "irudiaren_url": "/contenidos/evento/2026092911350415/es_def/images/Proyectonuevo1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "94623771"
-    },
-    {
-      "ekitaldia": "Txalainak",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "19:30",
-      "lekua": {
-        "non": "Plaza",
-        "herria": "Segura",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.009216,
-          -2.252519
-        ]
-      },
-      "prezioa": null,
-      "url": "https://musikazuzenean.eus/ekitaldia/txalainak-40",
-      "irudiaren_url": "/contenidos/evento/2026092912010484/es_def/images/images.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a542c7a8"
-    },
-    {
-      "ekitaldia": "BCUC eta Eyaa",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Atabal",
-        "herria": "Biarritz",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.4599592774731,
-          -1.539888381958
-        ]
-      },
-      "prezioa": 20.0,
-      "url": "https://www.atabal/-biarritz.fr/agenda/concerts/bcuc-eyaa-vendredi-2-octobre-2026",
-      "irudiaren_url": "/contenidos/evento/2026042711211590/es_def/images/50.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "42ce1761"
-    },
-    {
-      "ekitaldia": "Tam tam go! (2 de octubre - Bilbao)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Teatro Campos Elíseos",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.259415674602884,
-          -2.9312757592942082
-        ]
-      },
-      "prezioa": 34.0,
-      "url": "https://www.teatrocampos.com/espectaculo/tam-tam-go",
-      "irudiaren_url": "/contenidos/evento/2026051512463280/es_def/images/46.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ad200006"
-    },
-    {
-      "ekitaldia": "Desobedienteak 18/98",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Lasarte Aretoa",
-        "herria": "Igorre",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.1626879,
-          -2.7792776
-        ]
-      },
-      "prezioa": 8.0,
-      "url": "https://www.igorre.net/es-ES/Eventos/Paginas/20261002-desobedienteak-18-98.aspx",
-      "irudiaren_url": "/contenidos/evento/2026071511233953/es_def/images/5554.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "105f23ba"
-    },
-    {
-      "ekitaldia": "Stop, Stop, Alma Culter eta Supergatos",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Urban Rock Concept",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.858891,
-          -2.663154
-        ]
-      },
-      "prezioa": 15.0,
-      "url": "https://www.urbanrockconcept.com/evento/stop-stop-alma-culter-supergatos",
-      "irudiaren_url": "/contenidos/evento/2026090711481817/es_def/images/261002StopStopAlmaCulterSupergatosenVitoriaGasteiz.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "b58ecbf3"
-    },
-    {
-      "ekitaldia": "Alai eta Labar",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Laba",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.81654892510528,
-          -1.6420307443748186
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://laba.eus/#agenda",
-      "irudiaren_url": "/contenidos/evento/2026090816195347/es_def/images/62.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a78c5038"
-    },
-    {
-      "ekitaldia": "Jon G Labat 4tet",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Altxerri Jazz Club",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.322711275052,
-          -1.98122978210449
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://altxerri.com/",
-      "irudiaren_url": "/contenidos/evento/2026091813451478/es_def/images/egqikybnkm0sdsap1l1m1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "9fa996cb"
-    },
-    {
-      "ekitaldia": "Tina Golden Fire",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Casa de Cultura de Burlada",
-        "herria": "Burlada/Burlata",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.82431,
-          -1.62079
-        ]
-      },
-      "prezioa": 7.0,
-      "url": "https://redteatrosnavarra.com/es/agenda/tina-golden-fire-tributo-tina-turner-9616",
-      "irudiaren_url": "/contenidos/evento/2026092210154692/es_def/images/21.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6d719627"
-    },
-    {
-      "ekitaldia": "Estación Paraíso",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Seminarixoa",
-        "herria": "Bergara",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.117601,
-          -2.413579
-        ]
-      },
-      "prezioa": 8.0,
-      "url": "https://seminarixoa.eus/es/gertaera/estacion-paraiso?ch-fresh=6ab3b032b4be0",
-      "irudiaren_url": "/contenidos/evento/2026092313425494/es_def/images/images11.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "4f58175b"
-    },
-    {
-      "ekitaldia": "Ortzaizeko Kulturaldia 2026: Bertso afaria: Elixabet Exandi, Miren Artetxe",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Jantegia",
-        "herria": "Ossès",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.2418374,
-          -1.2841316
-        ]
-      },
-      "prezioa": 27.0,
-      "url": "https://www.eke.eus/eu/agenda/elixabet-exandi-miren-artetxe-bertsu-afaria",
-      "irudiaren_url": "/contenidos/evento/2026092505004900/es_def/images/40.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "7977f442"
-    },
-    {
-      "ekitaldia": "Teatro Urrup: Segunda oportunidad",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Latxartegi aretoa",
-        "herria": "Legazpi",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.05021895005582,
-          -2.3335722887120385
-        ]
-      },
-      "prezioa": 0,
-      "url": "https://www.legazpi.eus/es/legazpi/vive/agenda/eventodetalle/1844/-/teatro-urrup-segunda-oportunidad",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "fe683926"
-    },
-    {
-      "ekitaldia": "Haritik Tiraka",
-      "azalpena": "",
-      "mota": "antzerkia",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Zimiterioa",
-        "herria": "Zizurkil",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.199523,
-          -2.074074
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/Dd06dPOlyE3?stkn=bnJ4cjRvZGFneXpr",
-      "irudiaren_url": "/contenidos/evento/2026092910574052/es_def/images/40.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "677e81d1"
-    },
-    {
-      "ekitaldia": "Lohi Ensemble, Kullen, Dirdaia eta Daño Dolor",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Gasteizko Gaztetxea",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.847852,
-          -2.672286
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://musikazuzenean.eus/ekitaldia/lohi-ensemble-kullen-dirdaia-dano-dolor-dj-gasteiz-soul-club",
-      "irudiaren_url": "/contenidos/evento/2026092911523049/es_def/images/halabedirock2026e1789399059665.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2e1c850e"
-    },
-    {
-      "ekitaldia": "Ardi Galduak",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Galarrena taberna",
-        "herria": "Lekeitio",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.365509,
-          -2.503344
-        ]
-      },
-      "prezioa": null,
-      "url": "https://musikazuzenean.eus/ekitaldia/ardi-galduak",
-      "irudiaren_url": "/contenidos/evento/2026092911563241/es_def/images/Proyectonuevo4.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6f652d72"
-    },
-    {
-      "ekitaldia": "Vital Eguna 2026: LA PLAZUELA eta KAPARRAK",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:00",
-      "lekua": {
-        "non": "Plaza de los Fueros (Vitoria-Gasteiz)",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.845618,
-          -2.670277
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.fundacionvital.eus/eu/node/7564",
-      "irudiaren_url": "/contenidos/evento/2026100111593490/es_def/images/KAPARRAK.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "a4aadc3d"
-    },
-    {
-      "ekitaldia": "Mikel Azpiroz",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:15",
-      "lekua": {
-        "non": "Zelai Arizti Aretoa",
-        "herria": "Zumarraga",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.0898580605163,
-          -2.31420993804931
-        ]
-      },
-      "prezioa": 10.0,
-      "url": "https://www.zelaiarizti.eus/es/evento/ikuskizun-eszenikoak-2026-helduak",
-      "irudiaren_url": "/contenidos/evento/2025120509001337/es_def/images/Musika9.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "1e071656"
-    },
-    {
-      "ekitaldia": "Maya Ongaku",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Dabadaba",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3154482579131,
-          -1.97590884649663
-        ]
-      },
-      "prezioa": 16.0,
-      "url": "https://dabadabass.com/event/maya-ongaku-3996/register",
-      "irudiaren_url": "/contenidos/evento/2026051814574486/es_def/images/51.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "5b93dedb"
-    },
-    {
-      "ekitaldia": "Bilintx Saria 2026: Donostiako Bertsolari Sariketa: Peru Aiartza, Txaber Altube, Unai Azpiroz, Unai Gaztelumendi, Aiert Ordoñez, Josu Ordoñez",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Marruma Elkartea",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.3128,
-          -1.97499
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-10-02-donostia-sariketa",
-      "irudiaren_url": "/contenidos/evento/2026090305032024/es_def/images/6.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6bbb78e4"
-    },
-    {
-      "ekitaldia": "DOLUAK. Iker Clavero [Gazte Sortzaileak]",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "IAK Izaskun Arrue Kulturgunea",
-        "herria": "Gasteiz",
-        "herrialdea": "Álava",
-        "koordenatuak": [
-          42.8462303,
-          -2.6744884
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.vitoria/-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u_c59cf4f_1a088d29057_3b3",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "e0edd4dc"
-    },
-    {
-      "ekitaldia": "Berandu Baino Lehen, Grapa eta Argi Ta Garbi",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "20:30",
-      "lekua": {
-        "non": "Gaztetxe de Añorga",
-        "herria": "Donostia",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.320725,
-          -1.984449
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://musikazuzenean.eus/ekitaldia/berandu-baino-lehen-grapa-argi-ta-garbi",
-      "irudiaren_url": "/contenidos/evento/2026092911470939/es_def/images/Proyectonuevo3.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "9a56f87f"
-    },
-    {
-      "ekitaldia": "Transvision Vamp (2 de octubre - Bilbao)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Santana 27 - Fever",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.250098,
-          -2.899727
-        ]
-      },
-      "prezioa": 40.0,
-      "url": "https://www.santana27.com/conciertos/11-eventos/1528-transvision-vamp",
-      "irudiaren_url": "/contenidos/evento/2026012211203157/es_def/images/29.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "8b75eb1f"
-    },
-    {
-      "ekitaldia": "Blood Red Shoes",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Azkena",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.263603,
-          -2.929774
-        ]
-      },
-      "prezioa": 18.0,
-      "url": "https://azkena.eus/2-de-octubre-blood-red-shoes",
-      "irudiaren_url": "/contenidos/evento/2026041614272594/es_def/images/52.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "d7372295"
-    },
-    {
-      "ekitaldia": "Susan Santos",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Sala Totem",
-        "herria": "Villava/Atarrabia",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.83476,
-          -1.615006
-        ]
-      },
-      "prezioa": 20.0,
-      "url": "https://www.salatotem.com/2026-2-de-octubre-susan-santos",
-      "irudiaren_url": "/contenidos/evento/2026051914543560/es_def/images/70.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6cd9360d"
-    },
-    {
-      "ekitaldia": "Eguneko arrantza\" irakurketa musikatua",
-      "azalpena": "",
-      "mota": "hitzaldiak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Espelletenia",
-        "herria": "Larceveau-Arros-Cibits",
-        "herrialdea": "",
-        "koordenatuak": [
-          43.233204,
-          -1.0961022
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.eke.eus/eu/agenda/eguneko-arrantza-irakurketa-musikatua",
-      "irudiaren_url": "/contenidos/evento/2026091905001230/es_def/images/2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2d254ce2"
-    },
-    {
-      "ekitaldia": "Fiestas de Oñati 2026: KILIMAK",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Atzeko kale",
-        "herria": "Oñati",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.032888,
-          -2.411348
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.xn/--oati-gqa.eus/eu/agenda/onatiko-jaixak/jaixetako-egitaraua.pdf",
-      "irudiaren_url": "/contenidos/evento/2026092211330328/es_def/images/KILIMAK.jfif",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2520a436"
-    },
-    {
-      "ekitaldia": "Transvision Vamp",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Santana 27 - Fever",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.250098,
-          -2.899727
-        ]
-      },
-      "prezioa": 40.0,
-      "url": "https://www.santana27.com/conciertos/11-eventos/1528-transvision-vamp",
-      "irudiaren_url": "/contenidos/evento/2026012211203157/es_def/images/29.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "77d2f7be"
-    },
-    {
-      "ekitaldia": "Bris eta An Tec'H",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:00",
-      "lekua": {
-        "non": "Aitzina taberna",
-        "herria": "Pamplona/Iruña",
-        "herrialdea": "Navarra",
-        "koordenatuak": [
-          42.817643,
-          -1.648541
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://musikazuzenean.eus/ekitaldia/bris-an-tech",
-      "irudiaren_url": "/contenidos/evento/2026100112034828/es_def/images/Proyectonuevo8.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "43084c34"
-    },
-    {
-      "ekitaldia": "The Volcanics",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "inglé",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:30",
-      "lekua": {
-        "non": "Crazy Horse",
-        "herria": "Bilbo",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.270191,
-          -2.933164
-        ]
-      },
-      "prezioa": 15.0,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/02/the-volcanics/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092907335962/es_def/images/2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6530226e"
-    },
-    {
-      "ekitaldia": "Putzu Beltzean eta Última Batalla",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:30",
-      "lekua": {
-        "non": "Hiruputzu Gaztetxea",
-        "herria": "Zarautz",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.28239740750608,
-          -2.1646764037467903
-        ]
-      },
-      "prezioa": null,
-      "url": "https://musikazuzenean.eus/ekitaldia/putzu-beltzean-ultima-batalla",
-      "irudiaren_url": "/contenidos/evento/2026092912042849/es_def/images/Proyectonuevo5.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "2ed988e6"
-    },
-    {
-      "ekitaldia": "Ilentia",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "21:30",
-      "lekua": {
-        "non": "Txoberne taberna",
-        "herria": "Bakio",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.42869142537719,
-          -2.8077685810505364
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/03/ilentia/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026093012371105/es_def/images/txpresentacion2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "ff9b47b8"
-    },
-    {
-      "ekitaldia": "Fiestas de San Miguel 2026 en Basauri: Skabidean eta El Gato Lopez (tributo Ska-p)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:00",
-      "lekua": {
-        "non": "San Miguel",
-        "herria": "Basauri",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.239656,
-          -2.885518
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DcRdwGfAppy?img_index=4",
-      "irudiaren_url": "/contenidos/evento/2026082110030353/es_def/images/Musika2.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "798d5c62"
-    },
-    {
-      "ekitaldia": "Bertso ekitaldi berezia: Beñat Gaztelumendi, Joanes Illarregi, Aissa Intxausti, Alaia Martin Araitz Bizkai, Oihana Landa",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:00",
-      "lekua": {
-        "non": "Errebal plaza",
-        "herria": "Eibar",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.1849,
-          -2.47158
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-10-02-eibar-berezia",
-      "irudiaren_url": "/contenidos/evento/2026090305032701/es_def/images/joanesillarregi.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "6447c9c2"
-    },
-    {
-      "ekitaldia": "Fiestas de San Miguel 2026 en Basauri : Akeer eta Arnasestu (txosnak)",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:00",
-      "lekua": {
-        "non": "San Miguel - Txosnagunea",
-        "herria": "Basauri",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.239656,
-          -2.885518
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/Dc8_n7vOEGd?stkn=MWdpeHo5czluazRqeA==",
-      "irudiaren_url": "/contenidos/evento/2026090707562725/es_def/images/Musika1.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c2cf5970"
-    },
-    {
-      "ekitaldia": "Bertso jaialdia: Amets Arzallus, Nerea Ibarzabal, Unai Iturriaga, Maialen Lujanbio, Maddi Ane Txoperena",
-      "azalpena": "",
-      "mota": "bestelakoak",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:00",
-      "lekua": {
-        "non": "Olaburu frontoia",
-        "herria": "Iurreta",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.1833,
-          -2.63333
-        ]
-      },
-      "prezioa": null,
-      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2026-10-02-iurreta-jaialdia",
-      "irudiaren_url": "",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "97dd39bc"
-    },
-    {
-      "ekitaldia": "Fiestas de Kotarro 2026 en Gallarta: XSAKARA",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:30",
-      "lekua": {
-        "non": "Gallarta",
-        "herria": "Zierbena",
-        "herrialdea": "Bizkaia",
-        "koordenatuak": [
-          43.347655,
-          -3.086152
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.instagram.com/p/DdhV1n3DUSu?stkn=czEyZmRsaG1lejFh",
-      "irudiaren_url": "/contenidos/evento/2026092113442784/es_def/images/XSakara.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "c95046fe"
-    },
-    {
-      "ekitaldia": "Zeatikez eta Hofe",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:30",
-      "lekua": {
-        "non": "Plaza San Juan",
-        "herria": "Urnieta",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.24786328010289,
-          -1.9905129059096738
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.kulturklik.euskadi.eus/evento/2026/10/02/zeatikez-+-hofe/webkklik00-detalle/es/",
-      "irudiaren_url": "/contenidos/evento/2026092413532502/es_def/images/151.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "3c173476"
-    },
-    {
-      "ekitaldia": "Fiestas en Honor a la Virgen del Rosario 2026 en Urnieta: Zeatikez eta Hofe",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:30",
-      "lekua": {
-        "non": "Plaza San Juan",
-        "herria": "Urnieta",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.24786328010289,
-          -1.9905129059096738
-        ]
-      },
-      "prezioa": null,
-      "url": "https://www.urnieta.eus/documents/9774148/45228188/Programa+Urnieta+Sanmielak+2026.pdf/e84bbc1a-7780-0725-2446-d36981a7683c?t=1789722471725",
-      "irudiaren_url": "/contenidos/evento/2026092413532502/es_def/images/151.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "1f319693"
-    },
-    {
-      "ekitaldia": "ALJIBE GAUAK: Hilotz, Inertzia eta Lotura",
-      "azalpena": "",
-      "mota": "musika",
-      "hizkuntza": "eu",
-      "hasiera_data": "2026-10-02",
-      "hasiera_ordua": "22:30",
-      "lekua": {
-        "non": "Aljibe",
-        "herria": "Villabona",
-        "herrialdea": "Gipuzkoa",
-        "koordenatuak": [
-          43.189944,
-          -2.052454
-        ]
-      },
-      "prezioa": 5.0,
-      "url": "https://www.villabona.eus/es/agenda/-/asset_publisher/o7W275oLdOJQ/content/kontzertua-hilotz-inertzia-eta-lotura?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_o7W275oLdOJQ_as=null",
-      "irudiaren_url": "/contenidos/evento/2026092810391209/es_def/images/32.jpg",
-      "iturria": "kulturklik.eus",
-      "etiketak": [],
-      "nabarmendua": "0",
-      "id": "99b1a1e5"
-    },
     {
       "ekitaldia": "Fiestas de Agurain 2026 : POSIDONIA OCEANICA & HAIZEMIN (txosnas)",
       "azalpena": "",
@@ -130493,6 +128597,30 @@
       "id": "0e59a99a"
     },
     {
+      "ekitaldia": "Bertso jaialdia: Nerea Ibarzabal, Joanes Illarregi, Maialen Lujanbio, Aitor Mendiluze",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-01",
+      "hasiera_ordua": "19:30",
+      "lekua": {
+        "non": "Biteri kultur etxea",
+        "herria": "Hernani",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2666047615698,
+          -1.97620868682861
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-01-hernani-jaialdia",
+      "irudiaren_url": "/contenidos/evento/2026123105010906/es_def/images/20221218200357maialenlujanbiofoto960.jpg",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "d41aaf30"
+    },
+    {
       "ekitaldia": "Actividad familiar: Salburua y sus aves en familia",
       "azalpena": "",
       "mota": "bestelakoak",
@@ -131189,6 +129317,30 @@
       "id": "d25f3408"
     },
     {
+      "ekitaldia": "Bertso jaialdia: Sustrai Colina, Beñat Gaztelumendi, Nerea Ibarzabal, Joanes Illarregi, Maialen Lujanbio, Alaia Martin, Aitor Mendiluze, Julio Soto",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-02",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Amurrio antzokia",
+        "herria": "Amurrio",
+        "herrialdea": "Álava",
+        "koordenatuak": [
+          43.0523792061855,
+          -3.00049066543579
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-02-amurrio-jaialdia",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "246986e1"
+    },
+    {
       "ekitaldia": "Aarón Romero, Blackmoon eta Quasar",
       "azalpena": "",
       "mota": "musika",
@@ -131693,6 +129845,30 @@
       "id": "5a79059d"
     },
     {
+      "ekitaldia": "Bertso jaialdia: Saioa Alkaiza, Kattalin Arabolaza, Miren Artetxe, Andoni Egaña, Igor Elortza, Oihana Iguaran, Xabat Illarregi, Unai Iturriaga, Ane Labaka, Jon Maia, Julio Soto",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-03",
+      "hasiera_ordua": "11:00",
+      "lekua": {
+        "non": "Elorsoro Kiroldegia",
+        "herria": "Oiartzun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3,
+          -1.85785
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-03-oiartzun-jaialdia",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "0c304aa4"
+    },
+    {
       "ekitaldia": "Gabonak Arte 2026: Cuentacuentos: \"PAPEREZKO ZIRKUA",
       "azalpena": "",
       "mota": "antzerkia",
@@ -132051,6 +130227,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "a07c5183"
+    },
+    {
+      "ekitaldia": "Bertso jaialdia: Amets Arzallus, Sustrai Colina, Beñat Gaztelumendi, Nerea Ibarzabal, Joanes Illarregi, Maialen Lujanbio, Alaia Martin, Aitor Mendiluze",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-03",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Elorsoro Kiroldegia",
+        "herria": "Oiartzun",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.3,
+          -1.85785
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-03-oiartzun-jaialdia-2",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "7ca0463e"
     },
     {
       "ekitaldia": "Atearen bestaldean",
@@ -135845,6 +134045,30 @@
       "id": "e36e67db"
     },
     {
+      "ekitaldia": "Bertso jaialdia: Maddalen Arzallus, Sustrai Colina, Unai Iturriaga, Maialen Lujanbio, Julio Soto",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-10",
+      "hasiera_ordua": "17:00",
+      "lekua": {
+        "non": "Gaztelu zahar Aretoa",
+        "herria": "Hendaye",
+        "herrialdea": "",
+        "koordenatuak": [
+          43.3667,
+          -1.78333
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-10-hendaia-jaialdia",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "5481585c"
+    },
+    {
       "ekitaldia": "Txepeldunak",
       "azalpena": "",
       "mota": "antzerkia",
@@ -136491,6 +134715,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "d25a1b55"
+    },
+    {
+      "ekitaldia": "Bertso saioa: Sustrai Colina, Agin Laburu",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-13",
+      "hasiera_ordua": "12:00",
+      "lekua": {
+        "non": "Erribera Kultur Gunea eta Alorrenea sagardotegia",
+        "herria": "Astigarraga",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2817,
+          -1.94634
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-13-astigarraga-plaza-librea",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "fe9db7cb"
     },
     {
       "ekitaldia": "Living Library",
@@ -144941,6 +143189,30 @@
       "id": "dfe62017"
     },
     {
+      "ekitaldia": "Igor Elortza Matxalen Ertzilla Etxegibel, Rafa Rueda",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-29",
+      "hasiera_ordua": "19:00",
+      "lekua": {
+        "non": "Kultur Etxea",
+        "herria": "Orio",
+        "herrialdea": "Gipuzkoa",
+        "koordenatuak": [
+          43.2787,
+          -2.12537
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-29-orio-berezia",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "63ea2dee"
+    },
+    {
       "ekitaldia": "Lucia di Lammermoor",
       "azalpena": "",
       "mota": "antzerkia",
@@ -145251,6 +143523,30 @@
       "etiketak": [],
       "nabarmendua": "0",
       "id": "c93b84ec"
+    },
+    {
+      "ekitaldia": "Bertso saioa: Sustrai Colina, Maialen Lujanbio",
+      "azalpena": "",
+      "mota": "bestelakoak",
+      "hizkuntza": "eu",
+      "hasiera_data": "2027-01-29",
+      "hasiera_ordua": "21:00",
+      "lekua": {
+        "non": "Gaztainodi elkartea",
+        "herria": "Abadiño",
+        "herrialdea": "Bizkaia",
+        "koordenatuak": [
+          43.1511,
+          -2.60942
+        ]
+      },
+      "prezioa": null,
+      "url": "https://bdb.bertsozale.eus/web/saioa/view_agenda/2027-01-29-abadino-otordukoa",
+      "irudiaren_url": "",
+      "iturria": "kulturklik.eus",
+      "etiketak": [],
+      "nabarmendua": "0",
+      "id": "688d5dae"
     },
     {
       "ekitaldia": "ZER EKAR LEZAKETE TESTU KLASIKOEK? 2026",
